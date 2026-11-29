@@ -1,0 +1,2159 @@
+{
+  "date": "2026-11-29",
+  "rain_expected": "Dry / Overnight Thunder Possible",
+  "onset_window": null,
+  "peak_wind_primary_kmh": 38.3,
+  "peak_wind_secondary_kmh": 27.3,
+  "temp_high_c": 32.7,
+  "temp_low_c": 20.3,
+  "temp_high_low_display": "33°C (91°F) high, 20°C (69°F) low",
+  "served_call": {
+    "today_properties": {
+      "rain_expected": "Dry / Overnight Thunder Possible",
+      "onset_window": null,
+      "peak_wind_primary_kmh": 38.3,
+      "peak_wind_secondary_kmh": 27.3,
+      "temp_high_c": 32.7,
+      "temp_low_c": 20.3,
+      "rain": false,
+      "onset_hour": null,
+      "precip_mm": 0.0,
+      "rain_probability_pct": 0,
+      "mslp_trend_24h": "-1.6 hPa",
+      "synoptic_pattern": "Moderate large-scale gradient, lowest pressure toward the north",
+      "air_quality_aqi": 71
+    },
+    "extended_properties": [
+      {
+        "lead_time_days": 3,
+        "rain": false,
+        "rain_probability_pct": 28
+      },
+      {
+        "lead_time_days": 7,
+        "rain": true,
+        "rain_probability_pct": 60
+      }
+    ]
+  },
+  "call_source": "code_blend",
+  "cloud_anchors": [
+    {
+      "when": "early",
+      "cover": "Clear",
+      "source": "station"
+    },
+    {
+      "when": "midday",
+      "cover": "Partly cloudy"
+    },
+    {
+      "when": "evening",
+      "cover": "Mostly clear"
+    }
+  ],
+  "wind_anchors": [
+    {
+      "when": "early",
+      "direction": "NE",
+      "sustained_kmh": 6.0,
+      "gust_kmh": 11.8
+    },
+    {
+      "when": "midday",
+      "direction": "SSW",
+      "sustained_kmh": 7.4,
+      "gust_kmh": 17.8
+    },
+    {
+      "when": "evening",
+      "direction": "WSW",
+      "sustained_kmh": 10.6,
+      "gust_kmh": 23.1
+    }
+  ],
+  "mslp_trend_24h": "-1.6 hPa",
+  "synoptic_pattern": "Moderate large-scale gradient, lowest pressure toward the north",
+  "uv_index_max": "8.95 (Very high)",
+  "air_quality_aqi": "71 (Moderate)",
+  "uv_index": 8.95,
+  "air_quality_index": 71,
+  "uv_index_date": "2026-11-29",
+  "uv_index_source": "gfs_seamless",
+  "comparison": {},
+  "tiles": [
+    {
+      "label": "High / Low",
+      "unit": "°C · °F",
+      "lines": [
+        {
+          "text": "33° (91°) / 20° (69°)",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "label": "Rain",
+      "unit": null,
+      "lines": [
+        {
+          "text": "Dry / Overnight Thunder Possible",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "label": "Wind",
+      "unit": "km/h · kt",
+      "lines": [
+        {
+          "text": "early NE 6G12 (3G6)",
+          "primary": true
+        },
+        {
+          "text": "midday SSW 7G18 (4G10)",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "label": "Cloud",
+      "unit": null,
+      "lines": [
+        {
+          "text": "early Clear",
+          "primary": true
+        },
+        {
+          "text": "midday Partly cloudy",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "label": "UV / AQI",
+      "unit": null,
+      "lines": [
+        {
+          "text": "8.95 / 71",
+          "primary": true
+        },
+        {
+          "text": "Very high / Moderate",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "label": "Sun",
+      "unit": null,
+      "lines": [
+        {
+          "text": "06:25",
+          "primary": true
+        },
+        {
+          "text": "18:32",
+          "primary": true
+        }
+      ]
+    }
+  ],
+  "ground_aqi": [
+    {
+      "name": "Kisumu Airport",
+      "station_id": "A418534",
+      "aqi": 167,
+      "pm25": 167.0,
+      "pm10": 15.0,
+      "measured_at": "2026-11-29T00:00:00Z"
+    },
+    {
+      "name": "Ochieng' Avenue, Kisumu Central",
+      "station_id": "A418300",
+      "aqi": 160,
+      "pm25": 160.0,
+      "pm10": 18.0,
+      "measured_at": "2026-11-29T00:00:00Z"
+    },
+    {
+      "name": "Dunga Beach",
+      "station_id": "A418504",
+      "aqi": 66,
+      "pm25": 66.0,
+      "pm10": 37.0,
+      "measured_at": "2026-11-29T00:00:00Z"
+    }
+  ],
+  "sunrise": "06:25",
+  "sunset": "18:32",
+  "prediction_rows": [
+    {
+      "issued_at": "2026-11-29T03:02:39.604866Z",
+      "predictions": {
+        "day0": [
+          {
+            "model": "gfs_seamless",
+            "target_date": "2026-11-29",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 0,
+            "wind_kmh": 14.0,
+            "sustained_wind_kmh": 14.3,
+            "high_c": 31.4,
+            "low_c": 19.3,
+            "cloud_cover_pct": 66.2,
+            "peak_cape_jkg": 510.0,
+            "wind_direction_deg": 41.0,
+            "mslp_trend": -1.6000000000000227
+          },
+          {
+            "model": "ecmwf_ifs025",
+            "target_date": "2026-11-29",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 4,
+            "wind_kmh": 28.4,
+            "sustained_wind_kmh": 13.0,
+            "high_c": 32.0,
+            "low_c": 20.7,
+            "cloud_cover_pct": 40.4,
+            "peak_cape_jkg": 1270.0,
+            "wind_direction_deg": 232.0,
+            "mslp_trend": -1.1999999999999318
+          },
+          {
+            "model": "icon_seamless",
+            "target_date": "2026-11-29",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 0,
+            "wind_kmh": 22.7,
+            "sustained_wind_kmh": 13.5,
+            "high_c": 31.7,
+            "low_c": 20.1,
+            "cloud_cover_pct": 25.2,
+            "peak_cape_jkg": 790.0,
+            "wind_direction_deg": 254.0,
+            "mslp_trend": -2.199999999999932
+          },
+          {
+            "model": "ukmo_seamless",
+            "target_date": "2026-11-29",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 11,
+            "wind_kmh": 32.8,
+            "sustained_wind_kmh": 17.3,
+            "high_c": 31.4,
+            "low_c": 17.9,
+            "cloud_cover_pct": 30.0,
+            "peak_cape_jkg": 1630.0,
+            "wind_direction_deg": 226.0,
+            "mslp_trend": -1.3999999999999773
+          },
+          {
+            "model": "best_match",
+            "target_date": "2026-11-29",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 4,
+            "wind_kmh": 46.1,
+            "sustained_wind_kmh": 21.5,
+            "high_c": 31.9,
+            "low_c": 20.5,
+            "cloud_cover_pct": 43.7,
+            "peak_cape_jkg": 2220.0,
+            "wind_direction_deg": 243.0,
+            "mslp_trend": -1.3999999999999773
+          },
+          {
+            "model": "persistence",
+            "target_date": "2026-11-29",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": null,
+            "wind_kmh": 37.4,
+            "sustained_wind_kmh": null,
+            "high_c": 32.6,
+            "low_c": 19.8,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": 0.5
+          },
+          {
+            "model": "climatology",
+            "target_date": "2026-11-29",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 2.3781818181818184,
+            "rain_probability_pct": 49,
+            "wind_kmh": 38.379090909090905,
+            "sustained_wind_kmh": null,
+            "high_c": 30.395454545454545,
+            "low_c": 19.03181818181818,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          },
+          {
+            "model": "olw_blend",
+            "target_date": "2026-11-29",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 5,
+            "wind_kmh": 38.3,
+            "sustained_wind_kmh": null,
+            "high_c": 32.0,
+            "low_c": 20.0,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          },
+          {
+            "model": "olw_code_blend",
+            "target_date": "2026-11-29",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 0,
+            "wind_kmh": 38.33,
+            "sustained_wind_kmh": null,
+            "high_c": 32.7275,
+            "low_c": 20.3325,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          }
+        ],
+        "day3": [
+          {
+            "model": "gfs_seamless",
+            "target_date": "2026-12-02",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 26,
+            "wind_kmh": 24.5,
+            "sustained_wind_kmh": 24.1,
+            "high_c": 35.1,
+            "low_c": 20.0,
+            "cloud_cover_pct": 59.0,
+            "peak_cape_jkg": 690.0,
+            "wind_direction_deg": null,
+            "mslp_trend": 0.3000000000000682
+          },
+          {
+            "model": "ecmwf_ifs025",
+            "target_date": "2026-12-02",
+            "rain": true,
+            "onset": null,
+            "precip_mm": 0.7,
+            "rain_probability_pct": 43,
+            "wind_kmh": 32.4,
+            "sustained_wind_kmh": 10.1,
+            "high_c": 33.7,
+            "low_c": 20.7,
+            "cloud_cover_pct": 58.0,
+            "peak_cape_jkg": 2910.0,
+            "wind_direction_deg": null,
+            "mslp_trend": -0.39999999999997726
+          },
+          {
+            "model": "icon_seamless",
+            "target_date": "2026-12-02",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 2,
+            "wind_kmh": 27.4,
+            "sustained_wind_kmh": 12.3,
+            "high_c": 32.5,
+            "low_c": 23.1,
+            "cloud_cover_pct": 38.0,
+            "peak_cape_jkg": 2200.0,
+            "wind_direction_deg": null,
+            "mslp_trend": 0.0
+          },
+          {
+            "model": "ukmo_seamless",
+            "target_date": "2026-12-02",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 17,
+            "wind_kmh": 27.4,
+            "sustained_wind_kmh": 11.9,
+            "high_c": 32.3,
+            "low_c": 17.3,
+            "cloud_cover_pct": 14.0,
+            "peak_cape_jkg": 2070.0,
+            "wind_direction_deg": null,
+            "mslp_trend": 0.1999999999999318
+          },
+          {
+            "model": "best_match",
+            "target_date": "2026-12-02",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.1,
+            "rain_probability_pct": 43,
+            "wind_kmh": 40.0,
+            "sustained_wind_kmh": 17.4,
+            "high_c": 33.3,
+            "low_c": 21.0,
+            "cloud_cover_pct": 60.0,
+            "peak_cape_jkg": 3260.0,
+            "wind_direction_deg": null,
+            "mslp_trend": -0.39999999999997726
+          },
+          {
+            "model": "persistence",
+            "target_date": "2026-12-02",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": null,
+            "wind_kmh": 37.4,
+            "sustained_wind_kmh": null,
+            "high_c": 32.6,
+            "low_c": 19.8,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": 0.5
+          },
+          {
+            "model": "climatology",
+            "target_date": "2026-12-02",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 2.3781818181818184,
+            "rain_probability_pct": 49,
+            "wind_kmh": 38.379090909090905,
+            "sustained_wind_kmh": null,
+            "high_c": 30.395454545454545,
+            "low_c": 19.03181818181818,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          },
+          {
+            "model": "olw_blend",
+            "target_date": "2026-12-02",
+            "rain": false,
+            "onset": null,
+            "precip_mm": null,
+            "rain_probability_pct": 30,
+            "wind_kmh": null,
+            "sustained_wind_kmh": null,
+            "high_c": null,
+            "low_c": null,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          },
+          {
+            "model": "olw_code_blend",
+            "target_date": "2026-12-02",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.2,
+            "rain_probability_pct": 28,
+            "wind_kmh": null,
+            "sustained_wind_kmh": null,
+            "high_c": null,
+            "low_c": null,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          }
+        ],
+        "day7": [
+          {
+            "model": "gfs_seamless",
+            "target_date": "2026-12-06",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": 42,
+            "wind_kmh": 13.3,
+            "sustained_wind_kmh": 16.1,
+            "high_c": 29.1,
+            "low_c": 18.5,
+            "cloud_cover_pct": 88.0,
+            "peak_cape_jkg": 480.0,
+            "wind_direction_deg": null,
+            "mslp_trend": 0.6999999999999318
+          },
+          {
+            "model": "ecmwf_ifs025",
+            "target_date": "2026-12-06",
+            "rain": true,
+            "onset": null,
+            "precip_mm": 9.4,
+            "rain_probability_pct": 82,
+            "wind_kmh": 33.1,
+            "sustained_wind_kmh": 11.5,
+            "high_c": 28.3,
+            "low_c": 18.9,
+            "cloud_cover_pct": 76.0,
+            "peak_cape_jkg": 1180.0,
+            "wind_direction_deg": null,
+            "mslp_trend": 0.7999999999999545
+          },
+          {
+            "model": "icon_seamless",
+            "target_date": "2026-12-06",
+            "rain": null,
+            "onset": null,
+            "precip_mm": null,
+            "rain_probability_pct": null,
+            "wind_kmh": null,
+            "sustained_wind_kmh": null,
+            "high_c": null,
+            "low_c": null,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          },
+          {
+            "model": "ukmo_seamless",
+            "target_date": "2026-12-06",
+            "rain": null,
+            "onset": null,
+            "precip_mm": null,
+            "rain_probability_pct": 56,
+            "wind_kmh": null,
+            "sustained_wind_kmh": null,
+            "high_c": null,
+            "low_c": null,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          },
+          {
+            "model": "best_match",
+            "target_date": "2026-12-06",
+            "rain": true,
+            "onset": null,
+            "precip_mm": 8.0,
+            "rain_probability_pct": 82,
+            "wind_kmh": 39.6,
+            "sustained_wind_kmh": 13.4,
+            "high_c": 27.0,
+            "low_c": 18.8,
+            "cloud_cover_pct": 67.0,
+            "peak_cape_jkg": 1560.0,
+            "wind_direction_deg": null,
+            "mslp_trend": 0.7000000000000455
+          },
+          {
+            "model": "persistence",
+            "target_date": "2026-12-06",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 0.0,
+            "rain_probability_pct": null,
+            "wind_kmh": 37.4,
+            "sustained_wind_kmh": null,
+            "high_c": 32.6,
+            "low_c": 19.8,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": 0.5
+          },
+          {
+            "model": "climatology",
+            "target_date": "2026-12-06",
+            "rain": false,
+            "onset": null,
+            "precip_mm": 2.3781818181818184,
+            "rain_probability_pct": 49,
+            "wind_kmh": 38.379090909090905,
+            "sustained_wind_kmh": null,
+            "high_c": 30.395454545454545,
+            "low_c": 19.03181818181818,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          },
+          {
+            "model": "olw_blend",
+            "target_date": "2026-12-06",
+            "rain": true,
+            "onset": null,
+            "precip_mm": null,
+            "rain_probability_pct": 75,
+            "wind_kmh": null,
+            "sustained_wind_kmh": null,
+            "high_c": null,
+            "low_c": null,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          },
+          {
+            "model": "olw_code_blend",
+            "target_date": "2026-12-06",
+            "rain": true,
+            "onset": null,
+            "precip_mm": 5.6,
+            "rain_probability_pct": 60,
+            "wind_kmh": null,
+            "sustained_wind_kmh": null,
+            "high_c": null,
+            "low_c": null,
+            "cloud_cover_pct": null,
+            "peak_cape_jkg": null,
+            "wind_direction_deg": null,
+            "mslp_trend": null
+          }
+        ]
+      },
+      "window_predictions": [
+        {
+          "model": "gfs_seamless",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 0,
+          "wind_kmh": 12.6,
+          "sustained_wind_kmh": 14.3,
+          "high_c": 31.4,
+          "low_c": 19.3,
+          "cloud_cover_pct": 81.6,
+          "peak_cape_jkg": 510.0,
+          "wind_direction_deg": 35.0,
+          "mslp_trend": -1.7999999999999545
+        },
+        {
+          "model": "ecmwf_ifs025",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 4,
+          "wind_kmh": 28.4,
+          "sustained_wind_kmh": 11.8,
+          "high_c": 32.0,
+          "low_c": 20.0,
+          "cloud_cover_pct": 43.5,
+          "peak_cape_jkg": 1470.0,
+          "wind_direction_deg": 232.0,
+          "mslp_trend": -2.0
+        },
+        {
+          "model": "icon_seamless",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 0,
+          "wind_kmh": 22.7,
+          "sustained_wind_kmh": 13.5,
+          "high_c": 31.7,
+          "low_c": 20.1,
+          "cloud_cover_pct": 27.5,
+          "peak_cape_jkg": 790.0,
+          "wind_direction_deg": 254.0,
+          "mslp_trend": -2.599999999999909
+        },
+        {
+          "model": "ukmo_seamless",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 11,
+          "wind_kmh": 32.8,
+          "sustained_wind_kmh": 17.3,
+          "high_c": 31.4,
+          "low_c": 17.9,
+          "cloud_cover_pct": 30.7,
+          "peak_cape_jkg": 1630.0,
+          "wind_direction_deg": 226.0,
+          "mslp_trend": -1.7000000000000455
+        },
+        {
+          "model": "best_match",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 4,
+          "wind_kmh": 46.1,
+          "sustained_wind_kmh": 21.5,
+          "high_c": 31.9,
+          "low_c": 20.5,
+          "cloud_cover_pct": 49.2,
+          "peak_cape_jkg": 2500.0,
+          "wind_direction_deg": 243.0,
+          "mslp_trend": -2.0
+        },
+        {
+          "model": "persistence",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": null,
+          "wind_kmh": 37.4,
+          "sustained_wind_kmh": null,
+          "high_c": 32.6,
+          "low_c": 19.8,
+          "cloud_cover_pct": null,
+          "peak_cape_jkg": null,
+          "wind_direction_deg": null,
+          "mslp_trend": 0.5
+        },
+        {
+          "model": "climatology",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 2.3781818181818184,
+          "rain_probability_pct": 49,
+          "wind_kmh": 38.379090909090905,
+          "sustained_wind_kmh": null,
+          "high_c": 30.395454545454545,
+          "low_c": 19.03181818181818,
+          "cloud_cover_pct": null,
+          "peak_cape_jkg": null,
+          "wind_direction_deg": null,
+          "mslp_trend": null
+        },
+        {
+          "model": "olw_code_blend",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 0,
+          "wind_kmh": null,
+          "sustained_wind_kmh": null,
+          "high_c": 32.67,
+          "low_c": 20.34,
+          "cloud_cover_pct": null,
+          "peak_cape_jkg": null,
+          "wind_direction_deg": null,
+          "mslp_trend": null
+        }
+      ],
+      "secondary_predictions": [
+        {
+          "model": "gfs_seamless",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 0,
+          "wind_kmh": 14.0,
+          "sustained_wind_kmh": 24.2,
+          "high_c": 30.6,
+          "low_c": 20.7,
+          "cloud_cover_pct": 56.0,
+          "peak_cape_jkg": 510.0,
+          "wind_direction_deg": 79.0,
+          "mslp_trend": -1.6000000000000227
+        },
+        {
+          "model": "ecmwf_ifs025",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 4,
+          "wind_kmh": 28.4,
+          "sustained_wind_kmh": 13.0,
+          "high_c": 32.4,
+          "low_c": 21.1,
+          "cloud_cover_pct": 40.4,
+          "peak_cape_jkg": 1270.0,
+          "wind_direction_deg": 232.0,
+          "mslp_trend": -1.1999999999999318
+        },
+        {
+          "model": "icon_seamless",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 0,
+          "wind_kmh": 22.7,
+          "sustained_wind_kmh": 13.5,
+          "high_c": 32.1,
+          "low_c": 20.5,
+          "cloud_cover_pct": 25.2,
+          "peak_cape_jkg": 790.0,
+          "wind_direction_deg": 254.0,
+          "mslp_trend": -2.199999999999932
+        },
+        {
+          "model": "ukmo_seamless",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 0,
+          "wind_kmh": 35.3,
+          "sustained_wind_kmh": 21.2,
+          "high_c": 31.6,
+          "low_c": 17.4,
+          "cloud_cover_pct": 39.2,
+          "peak_cape_jkg": 3940.0,
+          "wind_direction_deg": 250.0,
+          "mslp_trend": -1.2999999999999545
+        },
+        {
+          "model": "best_match",
+          "target_date": null,
+          "rain": false,
+          "onset": null,
+          "precip_mm": 0.0,
+          "rain_probability_pct": 4,
+          "wind_kmh": 36.0,
+          "sustained_wind_kmh": 18.8,
+          "high_c": 29.8,
+          "low_c": 21.5,
+          "cloud_cover_pct": 40.2,
+          "peak_cape_jkg": 2320.0,
+          "wind_direction_deg": 232.0,
+          "mslp_trend": -1.0
+        }
+      ],
+      "secondary_scores": {},
+      "secondary_verified_at": null,
+      "window_opened_local": "2026-11-29T06:00:00",
+      "window_scores": {},
+      "window_verified_at": null,
+      "window_observed": null,
+      "day_over_day": {
+        "yesterday_high_c": 32.6,
+        "yesterday_low_c": 19.8,
+        "yesterday_rain": false,
+        "yesterday_thunder": false,
+        "yesterday_peak_wind_kmh": 37.4,
+        "today_rain_expected": false,
+        "today_consensus_high_c": 31.7,
+        "today_consensus_low_c": 19.7,
+        "today_consensus_peak_wind_kmh": 28.8,
+        "today_calibrated_peak_wind_kmh": 38.3,
+        "high_delta_c": -0.9,
+        "low_delta_c": -0.1,
+        "wind_delta_kmh": 0.9,
+        "cloud_delta_pct": -16.1,
+        "high_label": "about the same",
+        "wind_label": "similar winds",
+        "cloud_label": "clearer",
+        "rain_contrast": "dry by day, with thunder possible from the evening, peaking overnight",
+        "overview_comparison": "Clearer than yesterday; temperatures and winds little changed. Dry by day, with thunder possible from the evening, peaking overnight.",
+        "provenance": {
+          "rain": "era5_archive",
+          "high_c": "era5_archive",
+          "low_c": "era5_archive",
+          "peak_wind_kmh": "era5_archive",
+          "sustained_wind_kmh": "era5_archive",
+          "mslp_trend": "era5_archive",
+          "precip_mm": "era5_archive",
+          "cloud_cover_pct": "era5_archive",
+          "thunder": "metar_station",
+          "precipitation": "metar_station",
+          "station_cloud_oktas": "metar_station",
+          "station_high_c": "metar_station",
+          "station_low_c": "metar_station",
+          "station_peak_wind_kmh": "metar_station",
+          "station_wind_direction_deg": "metar_station"
+        }
+      }
+    }
+  ],
+  "observed_so_far": {
+    "precipitation": false,
+    "high_c": 21.0,
+    "low_c": 21.0,
+    "peak_wind_kmh": 0.0,
+    "peak_gust_kmh": null,
+    "cloud_oktas": 0.0,
+    "thunder": false,
+    "precipitation_onset": null,
+    "reported_through": "03:00"
+  },
+  "model_predictions": null,
+  "verification": {
+    "day0": {
+      "verified": false,
+      "note": null,
+      "note_sign_corrected_on": null
+    },
+    "day3": {
+      "verified": false,
+      "note": null,
+      "note_sign_corrected_on": null
+    },
+    "day7": {
+      "verified": false,
+      "note": null,
+      "note_sign_corrected_on": null
+    }
+  },
+  "local_bulletin": {
+    "source_name": "Kenya Meteorological Department (KMD)",
+    "text": "Kenya Meteorological Department (KMD): fetch failed (ConnectTimeout).",
+    "fetched_at_utc": "2026-11-29T03:02:39.605043Z",
+    "document_id": null
+  },
+  "yesterday_verification_summary": "Day+0 for 2026-11-28: gfs_seamless, ecmwf_ifs025, icon_seamless, ukmo_seamless, best_match and kenya_met called the rain right. Day+3 for 2026-11-25: gfs_seamless, icon_seamless and ukmo_seamless called the rain right; ecmwf_ifs025 and best_match did not. Day+7 for 2026-11-21: gfs_seamless, ecmwf_ifs025 and best_match called the rain right.",
+  "narrative_markdown": "## Today's Forecast\n\nClearer than yesterday; temperatures and winds little changed. Dry by day, with thunder possible from the evening, peaking overnight. 33°C (91°F) high, 20°C (69°F) low. Sky clear early as reported, partly cloudy at midday and mostly clear in the evening. Wind NE early, SSW at midday and WSW in the evening; gusts to 38 km/h (21 kt). UV index 8.9 (very high). Air quality 167 (unhealthy) at Kisumu Airport, the highest of 3 stations. As of 06:01, reports through 03:00: no rain; no thunder; high so far 21°C (70°F); low so far 21°C (70°F); peak sustained 0 km/h (0 kt); sky clear.\n\n## Extended Outlook\n\nTemperatures and winds much the same through Wednesday, with thunderstorms likely each day. Skies partly cloudy throughout. Wednesday's call: dry, 28%, with one of four models wet; highs 32 to 35°C (90 to 95°F). At this lead GFS has the best record, right 87% of the time over 102 checks.\n\nFurther out, cooling through Sunday, with showers and thunderstorms likely Thursday and Friday, and showers and thunderstorms possible Saturday and Sunday. Thursday: three of four models wet, highs 30 to 32°C (85 to 90°F). Friday: two of four models wet, highs 29 to 32°C (85 to 89°F). Saturday: two of three models wet, the week's wettest day at 6 mm (0.25 in) on average, highs 28 to 31°C (83 to 87°F), thunder possible rather than likely.\n\nOnly GFS, ECMWF and ICON reach past Friday. ECMWF and ICON are the wetter solutions from Thursday to Friday; GFS and UKMO keep it drier. Sunday's call: rain, 60%, with one of two models wet; highs around 29°C (84°F). At this lead ECMWF has the best record, right 90% of the time over 98 checks.\n\n## Severe Weather / Hazard Potential\n\nConvective instability in the hours ahead: UKMO 1630 J/kg, ECMWF 1470 J/kg, ICON 790 J/kg and GFS 510 J/kg. Thunder possible; any thunderstorm brings sudden gusts well above the 38 km/h (21 kt) forecast.\n\n## Winam Gulf — Conditions for Boaters\n\nPeak gust 27 km/h (15 kt). Any thunderstorm brings sudden gusts well above this figure; the water is unsafe while one is nearby.\n\n## Detailed Discussion\n\n### Synoptic Overview\n\nAcross roughly 2,600 km, pressure is lowest toward the north (1009 hPa) and highest toward the northeast (1015 hPa) — a 6 hPa spread, a moderate large-scale gradient. The lower pressure to the north is deepening over the next three days. Pressure is also falling toward the east, northeast, northwest, southeast, southwest, west — a large-scale feature building in that direction, though this sampling cannot say how fast or whether it will reach here. Pressure overhead is falling. Sampling is a nine-point ring at 12-degree spacing, so this locates a direction, not a centre or a front. Across the basin's 5 points, pressure today sits between 1012.3 and 1014.7 hPa, falling by 2.2 hPa over three days. Pressure here over the last 24 hours: -1.6 hPa.\n\n### Forecaster Confidence Notes\n\nOn rain the record ranks GFS first at Day+3, right 87% of the last 30 checks and ECMWF first at Day+7, right 90% of the last 30 checks. On today's high ECMWF is the warmest model at 32.0°C (89.6°F) and GFS the coolest at 31.4°C (88.5°F); the call's 32.7°C (90.9°F) sits at the warm end. At Day+0, no model is meaningfully better than the others here yet. At Day+3, ECMWF is the strongest rain caller here and kenya_met the weakest. At Day+7, ECMWF is the strongest rain caller here and GFS the weakest.\n\nFigures issued 06:01. Written by code; a discussion follows when a model answers.\n",
+  "narrative_source": "code",
+  "extended_trend": "temperatures and winds much the same through Wednesday, with thunderstorms likely each day",
+  "extended_days": [
+    {
+      "lead_time_days": 1,
+      "date": "2026-11-30",
+      "day_name": "Monday",
+      "models": [
+        "gfs_seamless",
+        "ecmwf_ifs025",
+        "icon_seamless",
+        "ukmo_seamless"
+      ],
+      "wet_votes": 0,
+      "precip_mm": 0.1,
+      "precip_by_model": {
+        "gfs_seamless": 0.0,
+        "ecmwf_ifs025": 0.2,
+        "icon_seamless": 0.0,
+        "ukmo_seamless": 0.0
+      },
+      "high_c": 32.5,
+      "high_min_c": 32.3,
+      "high_max_c": 32.6,
+      "low_c": 19.6,
+      "wind_kmh": 25.6,
+      "thunder": "likely",
+      "sky": "Partly cloudy"
+    },
+    {
+      "lead_time_days": 2,
+      "date": "2026-12-01",
+      "day_name": "Tuesday",
+      "models": [
+        "gfs_seamless",
+        "ecmwf_ifs025",
+        "icon_seamless",
+        "ukmo_seamless"
+      ],
+      "wet_votes": 0,
+      "precip_mm": 0.1,
+      "precip_by_model": {
+        "gfs_seamless": 0.1,
+        "ecmwf_ifs025": 0.4,
+        "icon_seamless": 0.0,
+        "ukmo_seamless": 0.0
+      },
+      "high_c": 33.1,
+      "high_min_c": 32.1,
+      "high_max_c": 33.8,
+      "low_c": 20.4,
+      "wind_kmh": 27.1,
+      "thunder": "likely",
+      "sky": "Partly cloudy"
+    },
+    {
+      "lead_time_days": 3,
+      "date": "2026-12-02",
+      "day_name": "Wednesday",
+      "models": [
+        "gfs_seamless",
+        "ecmwf_ifs025",
+        "icon_seamless",
+        "ukmo_seamless"
+      ],
+      "wet_votes": 1,
+      "precip_mm": 0.2,
+      "precip_by_model": {
+        "gfs_seamless": 0.0,
+        "ecmwf_ifs025": 0.7,
+        "icon_seamless": 0.0,
+        "ukmo_seamless": 0.0
+      },
+      "high_c": 33.4,
+      "high_min_c": 32.3,
+      "high_max_c": 35.1,
+      "low_c": 20.3,
+      "wind_kmh": 27.9,
+      "thunder": "likely",
+      "sky": "Partly cloudy"
+    },
+    {
+      "lead_time_days": 4,
+      "date": "2026-12-03",
+      "day_name": "Thursday",
+      "models": [
+        "gfs_seamless",
+        "ecmwf_ifs025",
+        "icon_seamless",
+        "ukmo_seamless"
+      ],
+      "wet_votes": 3,
+      "precip_mm": 3.2,
+      "precip_by_model": {
+        "gfs_seamless": 3.9,
+        "ecmwf_ifs025": 8.2,
+        "icon_seamless": 0.9,
+        "ukmo_seamless": 0.0
+      },
+      "high_c": 31.4,
+      "high_min_c": 29.5,
+      "high_max_c": 32.3,
+      "low_c": 19.9,
+      "wind_kmh": 33.1,
+      "thunder": "likely",
+      "sky": "Mostly cloudy"
+    },
+    {
+      "lead_time_days": 5,
+      "date": "2026-12-04",
+      "day_name": "Friday",
+      "models": [
+        "gfs_seamless",
+        "ecmwf_ifs025",
+        "icon_seamless",
+        "ukmo_seamless"
+      ],
+      "wet_votes": 2,
+      "precip_mm": 1.5,
+      "precip_by_model": {
+        "gfs_seamless": 0.0,
+        "ecmwf_ifs025": 0.1,
+        "icon_seamless": 4.3,
+        "ukmo_seamless": 1.5
+      },
+      "high_c": 30.5,
+      "high_min_c": 29.4,
+      "high_max_c": 31.8,
+      "low_c": 18.6,
+      "wind_kmh": 28.3,
+      "thunder": "likely",
+      "sky": "Mostly cloudy"
+    },
+    {
+      "lead_time_days": 6,
+      "date": "2026-12-05",
+      "day_name": "Saturday",
+      "models": [
+        "gfs_seamless",
+        "ecmwf_ifs025",
+        "icon_seamless"
+      ],
+      "wet_votes": 2,
+      "precip_mm": 6.3,
+      "precip_by_model": {
+        "gfs_seamless": 0.0,
+        "ecmwf_ifs025": 1.8,
+        "icon_seamless": 17.1
+      },
+      "high_c": 29.6,
+      "high_min_c": 28.5,
+      "high_max_c": 30.8,
+      "low_c": 19.9,
+      "wind_kmh": 30.3,
+      "thunder": "possible",
+      "sky": "Mostly cloudy"
+    },
+    {
+      "lead_time_days": 7,
+      "date": "2026-12-06",
+      "day_name": "Sunday",
+      "models": [
+        "gfs_seamless",
+        "ecmwf_ifs025"
+      ],
+      "wet_votes": 1,
+      "precip_mm": 4.7,
+      "precip_by_model": {
+        "gfs_seamless": 0.0,
+        "ecmwf_ifs025": 9.4
+      },
+      "high_c": 28.7,
+      "high_min_c": 28.3,
+      "high_max_c": 29.1,
+      "low_c": 18.7,
+      "wind_kmh": 23.2,
+      "thunder": "possible",
+      "sky": "Mostly cloudy"
+    }
+  ],
+  "extended_outlook": "Temperatures and winds much the same through Wednesday, with thunderstorms likely each day. Skies partly cloudy throughout. Wednesday's call: dry, 28%, with one of four models wet; highs 32 to 35°C (90 to 95°F). At this lead GFS has the best record, right 87% of the time over 102 checks.\n\nFurther out, cooling through Sunday, with showers and thunderstorms likely Thursday and Friday, and showers and thunderstorms possible Saturday and Sunday. Thursday: three of four models wet, highs 30 to 32°C (85 to 90°F). Friday: two of four models wet, highs 29 to 32°C (85 to 89°F). Saturday: two of three models wet, the week's wettest day at 6 mm (0.25 in) on average, highs 28 to 31°C (83 to 87°F), thunder possible rather than likely.\n\nOnly GFS, ECMWF and ICON reach past Friday. ECMWF and ICON are the wetter solutions from Thursday to Friday; GFS and UKMO keep it drier. Sunday's call: rain, 60%, with one of two models wet; highs around 29°C (84°F). At this lead ECMWF has the best record, right 90% of the time over 98 checks.",
+  "write_up_sources": null,
+  "synoptic_ring": {
+    "summary": {
+      "centre_mslp_hpa": 1012.3,
+      "lowest_label": "N",
+      "lowest_mslp_hpa": 1008.8,
+      "highest_label": "NE",
+      "highest_mslp_hpa": 1015.3,
+      "gradient_hpa": 6.5,
+      "gradient_strength": "moderate",
+      "tendencies": {
+        "centre": "deepening",
+        "N": "deepening",
+        "NE": "deepening",
+        "E": "deepening",
+        "SE": "deepening",
+        "S": "steady",
+        "SW": "deepening",
+        "W": "deepening",
+        "NW": "deepening"
+      },
+      "statements": [
+        "Across roughly 2,600 km, pressure is lowest toward the north (1009 hPa) and highest toward the northeast (1015 hPa) — a 6 hPa spread, a moderate large-scale gradient.",
+        "The lower pressure to the north is deepening over the next three days.",
+        "Pressure is also falling toward the east, northeast, northwest, southeast, southwest, west — a large-scale feature building in that direction, though this sampling cannot say how fast or whether it will reach here.",
+        "Pressure overhead is falling.",
+        "Sampling is a nine-point ring at 12-degree spacing, so this locates a direction, not a centre or a front."
+      ]
+    },
+    "points": [
+      {
+        "label": "centre",
+        "lat": -0.10544816,
+        "lon": 34.793453,
+        "dates": [
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "mslp_hpa": [
+          1012.3,
+          1011.4,
+          1010.1
+        ],
+        "precip_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cape_jkg": [
+          2220.0,
+          2500.0,
+          3040.0
+        ]
+      },
+      {
+        "label": "N",
+        "lat": 11.915642,
+        "lon": 34.789238,
+        "dates": [
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "mslp_hpa": [
+          1008.8,
+          1008.3,
+          1007.2
+        ],
+        "precip_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cape_jkg": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "label": "NE",
+        "lat": 11.915642,
+        "lon": 46.735428,
+        "dates": [
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "mslp_hpa": [
+          1015.3,
+          1014.5,
+          1013.7
+        ],
+        "precip_mm": [
+          0.0,
+          0.1,
+          0.3
+        ],
+        "cape_jkg": [
+          1150.0,
+          1180.0,
+          1420.0
+        ]
+      },
+      {
+        "label": "E",
+        "lat": -0.10544816,
+        "lon": 46.788776,
+        "dates": [
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "mslp_hpa": [
+          1013.2,
+          1012.1,
+          1011.4
+        ],
+        "precip_mm": [
+          0.0,
+          0.2,
+          0.4
+        ],
+        "cape_jkg": [
+          1300.0,
+          1920.0,
+          2200.0
+        ]
+      },
+      {
+        "label": "SE",
+        "lat": -12.126537,
+        "lon": 46.78058,
+        "dates": [
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "mslp_hpa": [
+          1013.6,
+          1012.2,
+          1011.8
+        ],
+        "precip_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cape_jkg": [
+          660.0,
+          790.0,
+          830.0
+        ]
+      },
+      {
+        "label": "S",
+        "lat": -12.126537,
+        "lon": 34.80216,
+        "dates": [
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "mslp_hpa": [
+          1010.6,
+          1009.3,
+          1011.1
+        ],
+        "precip_mm": [
+          0.1,
+          2.3,
+          2.9
+        ],
+        "cape_jkg": [
+          3610.0,
+          4500.0,
+          2680.0
+        ]
+      },
+      {
+        "label": "SW",
+        "lat": -12.126537,
+        "lon": 22.742807,
+        "dates": [
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "mslp_hpa": [
+          1014.5,
+          1013.1,
+          1012.0
+        ],
+        "precip_mm": [
+          7.2,
+          2.2,
+          6.5
+        ],
+        "cape_jkg": [
+          3030.0,
+          3160.0,
+          2690.0
+        ]
+      },
+      {
+        "label": "W",
+        "lat": -0.10544816,
+        "lon": 22.798128,
+        "dates": [
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "mslp_hpa": [
+          1012.2,
+          1010.4,
+          1010.4
+        ],
+        "precip_mm": [
+          0.4,
+          0.7,
+          7.2
+        ],
+        "cape_jkg": [
+          1500.0,
+          2250.0,
+          3100.0
+        ]
+      },
+      {
+        "label": "NW",
+        "lat": 11.915642,
+        "lon": 22.762331,
+        "dates": [
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "mslp_hpa": [
+          1009.7,
+          1008.8,
+          1007.9
+        ],
+        "precip_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cape_jkg": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "forward_cape_by_model": {
+    "gfs_seamless": 510.0,
+    "ecmwf_ifs025": 1470.0,
+    "icon_seamless": 790.0,
+    "ukmo_seamless": 1630.0,
+    "best_match": 2500.0
+  },
+  "basin_pressure": {
+    "points": 5,
+    "today_min_hpa": 1012.3,
+    "today_max_hpa": 1014.7,
+    "change_72h_hpa": -2.2
+  },
+  "cloud_bands": {
+    "times": [
+      "2026-11-29T00:00",
+      "2026-11-29T01:00",
+      "2026-11-29T02:00",
+      "2026-11-29T03:00",
+      "2026-11-29T04:00",
+      "2026-11-29T05:00",
+      "2026-11-29T06:00",
+      "2026-11-29T07:00",
+      "2026-11-29T08:00",
+      "2026-11-29T09:00",
+      "2026-11-29T10:00",
+      "2026-11-29T11:00",
+      "2026-11-29T12:00",
+      "2026-11-29T13:00",
+      "2026-11-29T14:00",
+      "2026-11-29T15:00",
+      "2026-11-29T16:00",
+      "2026-11-29T17:00",
+      "2026-11-29T18:00",
+      "2026-11-29T19:00",
+      "2026-11-29T20:00",
+      "2026-11-29T21:00",
+      "2026-11-29T22:00",
+      "2026-11-29T23:00"
+    ],
+    "models": {
+      "gfs_seamless": {
+        "low": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          24,
+          5,
+          0,
+          5,
+          5
+        ],
+        "high": [
+          5,
+          29,
+          12,
+          9,
+          74,
+          100,
+          77,
+          100,
+          100,
+          100,
+          100,
+          100,
+          75,
+          14,
+          14,
+          23,
+          10,
+          38,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      "ecmwf_ifs025": {
+        "low": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          4,
+          6,
+          7,
+          7,
+          6,
+          5,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "high": [
+          8,
+          21,
+          45,
+          66,
+          81,
+          93,
+          94,
+          75,
+          45,
+          27,
+          36,
+          56,
+          66,
+          51,
+          25,
+          5,
+          0,
+          0,
+          0,
+          16,
+          37,
+          48,
+          35,
+          11
+        ]
+      },
+      "icon_seamless": {
+        "low": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          46,
+          42,
+          75,
+          85,
+          70
+        ],
+        "high": [
+          74,
+          65,
+          27,
+          50,
+          38,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ukmo_seamless": {
+        "low": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          9,
+          6,
+          3,
+          0,
+          0,
+          3,
+          0,
+          5,
+          30,
+          28
+        ],
+        "high": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          42,
+          23,
+          0,
+          0,
+          97,
+          100,
+          95,
+          0,
+          97,
+          83,
+          63,
+          41,
+          0
+        ]
+      },
+      "best_match": {
+        "low": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          5,
+          7,
+          3,
+          1,
+          1,
+          19,
+          2,
+          0,
+          9
+        ],
+        "high": [
+          9,
+          8,
+          16,
+          100,
+          98,
+          99,
+          93,
+          79,
+          20,
+          23,
+          25,
+          50,
+          78,
+          52,
+          41,
+          5,
+          0,
+          0,
+          1,
+          21,
+          77,
+          73,
+          48,
+          2
+        ]
+      }
+    }
+  },
+  "review_findings": [
+    {
+      "kind": "ranking",
+      "checks": 76,
+      "claim": "At Day+0, no model is meaningfully better than the others here yet."
+    },
+    {
+      "kind": "tendency",
+      "checks": 105,
+      "claim": "At Day+0, gfs_seamless slightly over-forecasts daytime highs here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 105,
+      "claim": "At Day+0, gfs_seamless slightly under-forecasts overnight lows here."
+    },
+    {
+      "kind": "bias",
+      "checks": 105,
+      "claim": "At Day+0, gfs_seamless systematically under-forecasts peak wind here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 75,
+      "claim": "At Day+0, gfs_seamless slightly over-forecasts cloud cover here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 105,
+      "claim": "At Day+0, ecmwf_ifs025 slightly under-forecasts daytime highs here."
+    },
+    {
+      "kind": "bias",
+      "checks": 105,
+      "claim": "At Day+0, ecmwf_ifs025 systematically under-forecasts peak wind here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 75,
+      "claim": "At Day+0, ecmwf_ifs025 slightly over-forecasts cloud cover here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 105,
+      "claim": "At Day+0, icon_seamless slightly under-forecasts daytime highs here."
+    },
+    {
+      "kind": "bias",
+      "checks": 105,
+      "claim": "At Day+0, icon_seamless systematically over-forecasts overnight lows here."
+    },
+    {
+      "kind": "bias",
+      "checks": 105,
+      "claim": "At Day+0, icon_seamless systematically under-forecasts peak wind here."
+    },
+    {
+      "kind": "bias",
+      "checks": 75,
+      "claim": "At Day+0, icon_seamless systematically over-forecasts cloud cover here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 105,
+      "claim": "At Day+0, ukmo_seamless slightly under-forecasts daytime highs here."
+    },
+    {
+      "kind": "bias",
+      "checks": 105,
+      "claim": "At Day+0, ukmo_seamless systematically under-forecasts overnight lows here."
+    },
+    {
+      "kind": "bias",
+      "checks": 105,
+      "claim": "At Day+0, ukmo_seamless systematically under-forecasts peak wind here."
+    },
+    {
+      "kind": "bias",
+      "checks": 75,
+      "claim": "At Day+0, ukmo_seamless systematically under-forecasts cloud cover here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 105,
+      "claim": "At Day+0, best_match slightly under-forecasts daytime highs here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 105,
+      "claim": "At Day+0, best_match slightly under-forecasts peak wind here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 76,
+      "claim": "At Day+0, kenya_met slightly under-forecasts daytime highs here."
+    },
+    {
+      "kind": "convective",
+      "checks": 43,
+      "claim": "At Day+0, gfs_seamless does not see this location's thunderstorms coming."
+    },
+    {
+      "kind": "ranking",
+      "checks": 40,
+      "claim": "At Day+3, ecmwf_ifs025 is the strongest rain caller here and kenya_met the weakest."
+    },
+    {
+      "kind": "tendency",
+      "checks": 102,
+      "claim": "At Day+3, gfs_seamless slightly over-forecasts daytime highs here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 102,
+      "claim": "At Day+3, gfs_seamless slightly under-forecasts overnight lows here."
+    },
+    {
+      "kind": "bias",
+      "checks": 102,
+      "claim": "At Day+3, gfs_seamless systematically under-forecasts peak wind here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 63,
+      "claim": "At Day+3, gfs_seamless slightly over-forecasts cloud cover here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 102,
+      "claim": "At Day+3, ecmwf_ifs025 slightly under-forecasts daytime highs here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 102,
+      "claim": "At Day+3, ecmwf_ifs025 slightly under-forecasts peak wind here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 102,
+      "claim": "At Day+3, icon_seamless slightly under-forecasts daytime highs here."
+    },
+    {
+      "kind": "bias",
+      "checks": 102,
+      "claim": "At Day+3, icon_seamless systematically over-forecasts overnight lows here."
+    },
+    {
+      "kind": "bias",
+      "checks": 102,
+      "claim": "At Day+3, icon_seamless systematically under-forecasts peak wind here."
+    },
+    {
+      "kind": "bias",
+      "checks": 63,
+      "claim": "At Day+3, icon_seamless systematically over-forecasts cloud cover here."
+    },
+    {
+      "kind": "bias",
+      "checks": 102,
+      "claim": "At Day+3, ukmo_seamless systematically under-forecasts overnight lows here."
+    },
+    {
+      "kind": "bias",
+      "checks": 102,
+      "claim": "At Day+3, ukmo_seamless systematically under-forecasts peak wind here."
+    },
+    {
+      "kind": "bias",
+      "checks": 63,
+      "claim": "At Day+3, ukmo_seamless systematically under-forecasts cloud cover here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 40,
+      "claim": "At Day+3, kenya_met slightly over-forecasts daytime highs here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 40,
+      "claim": "At Day+3, kenya_met slightly under-forecasts overnight lows here."
+    },
+    {
+      "kind": "ranking",
+      "checks": 98,
+      "claim": "At Day+7, ecmwf_ifs025 is the strongest rain caller here and gfs_seamless the weakest."
+    },
+    {
+      "kind": "tendency",
+      "checks": 98,
+      "claim": "At Day+7, gfs_seamless slightly over-forecasts daytime highs here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 98,
+      "claim": "At Day+7, gfs_seamless slightly under-forecasts overnight lows here."
+    },
+    {
+      "kind": "bias",
+      "checks": 98,
+      "claim": "At Day+7, gfs_seamless systematically under-forecasts peak wind here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 59,
+      "claim": "At Day+7, gfs_seamless slightly over-forecasts cloud cover here."
+    },
+    {
+      "kind": "bias",
+      "checks": 98,
+      "claim": "At Day+7, ecmwf_ifs025 systematically under-forecasts daytime highs here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 98,
+      "claim": "At Day+7, ecmwf_ifs025 slightly over-forecasts overnight lows here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 98,
+      "claim": "At Day+7, ecmwf_ifs025 slightly under-forecasts peak wind here."
+    },
+    {
+      "kind": "bias",
+      "checks": 98,
+      "claim": "At Day+7, best_match systematically under-forecasts daytime highs here."
+    },
+    {
+      "kind": "tendency",
+      "checks": 98,
+      "claim": "At Day+7, best_match slightly over-forecasts overnight lows here."
+    }
+  ],
+  "lead_records": [
+    {
+      "lead_time_days": 3,
+      "best_model": "gfs_seamless",
+      "rain_pct": 86.7,
+      "checks": 102
+    },
+    {
+      "lead_time_days": 7,
+      "best_model": "ecmwf_ifs025",
+      "rain_pct": 90.0,
+      "checks": 98
+    }
+  ],
+  "whatsapp_summary": null,
+  "earlier_issuances": [],
+  "morning_issuance": null,
+  "guidance_initialised_at": "2026-11-28T18:00:00Z",
+  "guidance_age_hours": 9.02240573611111,
+  "guidance_source": "observed",
+  "forecast_reach": {
+    "gfs_seamless": 7,
+    "ecmwf_ifs025": 7,
+    "icon_seamless": 6,
+    "ukmo_seamless": 5,
+    "best_match": 7
+  },
+  "meta": {
+    "generated_at_utc": "2026-11-29T03:02:39.605069Z",
+    "llm_provider": "GeminiProvider",
+    "llm_model": "gemini-3.6-flash",
+    "narrative_llm_model": null,
+    "llm_call_outcome": "served",
+    "pipeline_version": "0.1.0",
+    "system_prompt_sha256": "cb57f8dbbe0fe44ba844f62ba359caa3b423a911c9c7fbc2962489dff5a77bcd",
+    "finish_reason": "STOP",
+    "input_tokens": 40289,
+    "output_tokens": 280,
+    "thought_tokens": 3188,
+    "prompt_size": {
+      "user_prompt_chars": 82424,
+      "judgment_prompt_chars": 19836,
+      "narrative_prompt_chars": 39492,
+      "blocks": {
+        "PREAMBLE": 298,
+        "CALENDAR": 910,
+        "FORECAST WINDOWS": 692,
+        "HOURS AHEAD": 18354,
+        "TODAY'S MULTI-MODEL GUIDANCE": 25311,
+        "TODAY'S MULTI-MODEL GUIDANCE/primary_extended_daily": 8383,
+        "TODAY'S MULTI-MODEL GUIDANCE/secondary_extended_daily": 8387,
+        "TODAY'S MULTI-MODEL GUIDANCE/regional_pressure": 4205,
+        "TODAY'S MULTI-MODEL GUIDANCE/air_quality": 2183,
+        "TODAY'S MULTI-MODEL GUIDANCE/airport_metar": 576,
+        "TODAY'S MULTI-MODEL GUIDANCE/synoptic_scale_pressure": 1163,
+        "EXTRACTED PER-MODEL PREDICTIONS": 2190,
+        "GUIDANCE RECENCY": 338,
+        "CONVECTIVE INSTABILITY": 666,
+        "DAY-OVER-DAY COMPARISON": 1459,
+        "NEXT THREE DAYS": 185,
+        "SKY AT EACH ANCHOR": 332,
+        "SKY BY DAY": 594,
+        "WIND DIRECTION": 555,
+        "WIND SHIFT": 184,
+        "SECONDARY POINT WIND": 689,
+        "PEAK UV INDEX": 611,
+        "CALIBRATED PEAK GUST": 1329,
+        "OBSERVED SO FAR TODAY": 955,
+        "GROUND AQI STATIONS": 587,
+        "GROUND AQI SUMMARY": 226,
+        "GROUND AQI LAST KNOWN": 293,
+        "LOCAL BULLETIN": 127,
+        "PRE-COMPUTED VERIFICATION RESULTS": 7059,
+        "MODEL TRACK RECORD": 4330,
+        "LONG-RUN REVIEW": 14150
+      },
+      "trailing_median_chars": 81761,
+      "growth_pct": 0.81
+    },
+    "response_schema_sha256": "2850e5fcab69ecee06cc75ea51daccc4c3b616f219920b5f77fecd31d963c22e",
+    "nullable_fields": [
+      "/extended_properties[]/rain_probability_pct",
+      "/today_properties/air_quality_aqi",
+      "/today_properties/mslp_trend_24h",
+      "/today_properties/onset_hour",
+      "/today_properties/onset_window",
+      "/today_properties/peak_wind_primary_kmh",
+      "/today_properties/peak_wind_secondary_kmh",
+      "/today_properties/precip_mm",
+      "/today_properties/rain_probability_pct",
+      "/today_properties/synoptic_pattern"
+    ],
+    "narrative_findings": [],
+    "information_moved": {
+      "first_issuance_of_day": true,
+      "guidance_is_newer": null,
+      "observation_disagreements": [],
+      "notable_disagreements": [],
+      "sustained_wind_gap": {
+        "consensus_kmh": 15.919999999999998,
+        "observed_kmh": 0.0,
+        "delta_kmh": -15.919999999999998,
+        "model_count": 5
+      },
+      "low_divergence": null
+    },
+    "refreshed_at": null,
+    "trigger_source": "workflow_dispatch",
+    "issued_local_time": "06:01",
+    "observations_local_time": "06:01",
+    "degradations": [
+      {
+        "code": "narrative_unavailable",
+        "summary": "Today's figures are decided and published. The written discussion follows when a model answers; the numbers are the same ones this forecast is scored on.",
+        "detail": "The write-up is asked for after the forecast is committed and published (ROADMAP item 189), by `olw write-up`, from the archived prompts and the stored call. Until it lands the entry carries the placeholder."
+      }
+    ]
+  }
+}
