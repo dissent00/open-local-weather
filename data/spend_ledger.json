@@ -258,6 +258,23 @@
       "purpose": "forecast",
       "outcome": "http_404",
       "elapsed_s": 0.175
+    },
+    {
+      "at": "2026-11-30T03:03:47.820029+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "timeout",
+      "elapsed_s": 90.08
+    },
+    {
+      "at": "2026-11-30T03:08:17.901925+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 35.233,
+      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
     }
   ]
 }
