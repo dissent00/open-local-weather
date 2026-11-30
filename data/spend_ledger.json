@@ -2,40 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-11-23T03:02:05.337757+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "forecast",
-      "outcome": "http_200",
-      "elapsed_s": 17.745
-    },
-    {
-      "at": "2026-11-23T03:02:25.363730+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 28.115,
-      "audit": "passed: today; unanswered: extended, severe, secondary, synoptic, confidence"
-    },
-    {
-      "at": "2026-11-23T03:02:53.509962+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.8-flash",
-      "purpose": "write-up",
-      "outcome": "http_503",
-      "elapsed_s": 28.184
-    },
-    {
-      "at": "2026-11-23T03:03:21.696417+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "openai/gpt-oss-120b",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 2.956,
-      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
-    },
-    {
       "at": "2026-11-24T04:38:14.321001+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -268,6 +234,30 @@
       "outcome": "http_200",
       "elapsed_s": 3.024,
       "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-11-30T03:02:07.266104+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "forecast",
+      "outcome": "http_503",
+      "elapsed_s": 8.031
+    },
+    {
+      "at": "2026-11-30T03:02:15.300166+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "forecast",
+      "outcome": "timeout",
+      "elapsed_s": 90.146
+    },
+    {
+      "at": "2026-11-30T03:03:45.449581+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "nex-agi/nex-n2.5-pro:free",
+      "purpose": "forecast",
+      "outcome": "http_404",
+      "elapsed_s": 0.175
     }
   ]
 }
