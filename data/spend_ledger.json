@@ -275,6 +275,30 @@
       "outcome": "http_200",
       "elapsed_s": 35.233,
       "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-12-01T03:36:36.171128+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "forecast",
+      "outcome": "http_503",
+      "elapsed_s": 5.208
+    },
+    {
+      "at": "2026-12-01T03:36:41.383493+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "forecast",
+      "outcome": "http_503",
+      "elapsed_s": 11.711
+    },
+    {
+      "at": "2026-12-01T03:36:53.099028+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "nex-agi/nex-n2.5-pro:free",
+      "purpose": "forecast",
+      "outcome": "http_404",
+      "elapsed_s": 0.119
     }
   ]
 }
