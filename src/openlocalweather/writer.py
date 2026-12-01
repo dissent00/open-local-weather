@@ -619,6 +619,77 @@ def ask_writer(provider, system_prompt: str, user_prompt: str, accept) -> WriteU
     return answer
 
 
+# --- the Discussion: item 200 ------------------------------------------------
+
+# About 180 words asked for, refused above 220: three short paragraphs
+# with room for the model to finish its last sentence. A first cut for
+# the backtest, to be measured against what the models write.
+DISCUSSION_WORDS = 180
+DISCUSSION_WORD_CAP = 220
+
+
+def build_discussion_prompt(place: str) -> str:
+    """The Discussion's system prompt; the user message is the drivers."""
+    return f"""You write the Discussion for {place}'s daily forecast: what drives the weather, what follows, and how sure the forecast is. The forecast's figures are already on the page above you. Your reader wants the why behind them, the way a forecaster's discussion explains a forecast rather than repeats it.
+
+The message that follows holds the drivers: code's reading of the models and of this place's own record, each line a fact. Explain them.
+
+Write about {DISCUSSION_WORDS} words in two or three short paragraphs:
+- What drives today: the instability and when it peaks, how many models bring rain and when, the wind's turn, and what they add up to together.
+- What follows: how the coming days differ from the next two, as the drivers compare them, and the large-scale pattern where it bears on that. Name the days.
+- How sure, and why: where the forecast sits among the models, a model's known bias here, how yesterday's forecast fared, and the met service's view.
+Connect the facts into cause and effect; that is the point. Leave out a driver that adds nothing. Invent no fact, and when the drivers do not explain something, do not explain it either.
+
+RULES CHECKED IN CODE. A discussion that breaks one is discarded.
+1. Every number you write is in the drivers, or is one of their figures converted (Celsius to Fahrenheit, km/h to knots, mm to inches) or rounded as the page shows it. Never a figure of your own.
+2. Model names as the drivers name them, never an id such as gfs_seamless.
+3. Never write the drivers' heading, DRIVERS, or quote a line's label such as "the lean" or "what follows"; say what the line holds.
+4. At most {DISCUSSION_WORD_CAP} words. Plain prose in complete sentences: no headings, lists or emojis.
+
+Return JSON with one field, discussion."""
+
+
+def audit_discussion(text: str, drivers: str) -> list[str]:
+    """Why a discussion is not publishable, or [] when it is — the
+    section audit's checks that apply to a passage written from the
+    drivers alone."""
+    defects: list[str] = []
+    body = normalise_prose(text).strip()
+    if not body:
+        return ["empty"]
+    if re.search(r"^\s*#", body, flags=re.M):
+        defects.append("carries a heading")
+
+    words = len(body.split())
+    if words > DISCUSSION_WORD_CAP:
+        defects.append(f"{words} words, cap {DISCUSSION_WORD_CAP}")
+
+    allowed = allowed_numbers(drivers)
+    strays = []
+    for token, unit in _UNIT_NUMBER.findall(body):
+        value = _value(token)
+        key = _unit_key(token, unit)
+        permitted = allowed[key] if key else allowed["bare"]
+        if value is not None and value not in permitted:
+            strays.append(f"{token}{unit}" if key else token)
+    if strays:
+        defects.append("figures not in the drivers: " + ", ".join(sorted(set(strays))[:6]))
+
+    if any(model_id in body.lower() for model_id in _MODEL_IDS):
+        defects.append("names a model id")
+    labels = [l for l in BRIEF_LABELS if re.search(rf"\b{re.escape(l)}\b", body)]
+    if labels:
+        defects.append("brief labels: " + ", ".join(labels))
+
+    for paragraph in body.split("\n\n"):
+        reason = phrase_defect(paragraph.strip())
+        if reason:
+            defects.append(f"shape: {reason}")
+            break
+
+    return defects
+
+
 def model_display_name(model_id: str) -> str:
     """The sign-off's name for a model: "gemini-3.6-flash" reads "Gemini 3.6
     Flash", a gateway's "vendor/model:free" reads as its model."""

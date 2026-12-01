@@ -243,7 +243,7 @@ def test_keys_are_not_also_named_by_hand(name):
 
 
 #: Every workflow that hands provider credentials to a run.
-CREDENTIAL_WORKFLOWS = PIPELINE_WORKFLOWS + ["model_probe.yml", "writer_probe.yml"]
+CREDENTIAL_WORKFLOWS = PIPELINE_WORKFLOWS + ["model_probe.yml", "writer_probe.yml", "discussion_probe.yml"]
 
 
 def _configured_key_names() -> set[str]:

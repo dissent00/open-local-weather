@@ -1,0 +1,95 @@
+# The Discussion backtest — ROADMAP item 200 step 2. Asks one route for
+# the Discussion on archived days, from the drivers that morning's run
+# would have built, and uploads each day's drivers beside its answer for
+# the operator to read. Manual only: it spends the route's free allowance.
+#
+# RUNS HERE RATHER THAN ON A LAPTOP because the keys are repository secrets
+# and should stay them.
+name: Discussion probe
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: "A link named in location.yaml, such as groq; blank to name a route below"
+        required: false
+        default: ""
+      kind:
+        description: "Link kind: openai or gemini"
+        required: true
+        default: openai
+      env_prefix:
+        description: "Credential prefix: the key is {PREFIX}_API_KEY"
+        required: true
+        default: LLM
+      base_url:
+        description: "Endpoint for an openai-kind route"
+        required: false
+        default: ""
+      model:
+        description: "Model id for a route named here"
+        required: false
+        default: ""
+      days:
+        description: "How many archived days, newest first"
+        required: true
+        default: "30"
+      pause_s:
+        description: "Seconds between days"
+        required: true
+        default: "20"
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      # The whole history: each day's yesterday is read from the actuals
+      # cache as that day's forecast commit left it.
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install package
+        run: pip install -e .
+
+      # The same step the forecast uses — see forecast.yml for why each
+      # secret is named rather than the whole `secrets` context read.
+      - name: Provider credentials
+        env:
+          ALL_VARS: ${{ toJSON(vars) }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: |
+          set -o pipefail
+          emit() {
+            jq -r --arg p '^[A-Z0-9_]+_(API_KEY|BASE_URL|MODEL|FALLBACK_MODELS|JSON_MODE|MAX_TOKENS)$' '
+              to_entries[]
+              | select(.key | test($p))
+              | select(.value != null and .value != "")
+              | "\(.key)<<__OLW_ENV__\n\(.value)\n__OLW_ENV__"' <<<"$1"
+          }
+          # `env` holds the secrets named above; the allowlist keeps only those.
+          { emit "$ALL_VARS"; emit "$(jq -n env)"; } >> "$GITHUB_ENV"
+
+      - name: Probe
+        run: |
+          set -o pipefail
+          python tools/probe_discussion.py \
+            ${{ inputs.link && format('--link "{0}"', inputs.link) || '' }} \
+            --kind "${{ inputs.kind }}" --env-prefix "${{ inputs.env_prefix }}" \
+            ${{ inputs.base_url && format('--base-url "{0}"', inputs.base_url) || '' }} \
+            ${{ inputs.model && format('--model "{0}"', inputs.model) || '' }} \
+            --days "${{ inputs.days }}" --pause-s "${{ inputs.pause_s }}" \
+            --out "$RUNNER_TEMP/discussion.md" 2>&1 | tee "$RUNNER_TEMP/probe.log"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: discussion-probe
+          path: |
+            ${{ runner.temp }}/probe.log
+            ${{ runner.temp }}/discussion.md

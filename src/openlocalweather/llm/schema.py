@@ -255,6 +255,14 @@ class WriteUpResponse(BaseModel):
     confidence: str | None = None
 
 
+# The Discussion — ROADMAP item 200. One passage, asked separately from
+# the sections, from the drivers alone. Not scored.
+class DiscussionResponse(BaseModel):
+    """The day's discussion, a few short paragraphs of Markdown."""
+
+    discussion: str | None = None
+
+
 # The two calls merged, and the shape everything downstream still reads.
 #
 # Kept deliberately: the pipeline, the store, the renderers and the Dart port
