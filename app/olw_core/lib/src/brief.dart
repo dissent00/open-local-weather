@@ -47,6 +47,14 @@ const _reviewFindingsMini = 3;
 const _bulletinMaxChars = 700;
 const _basinSteadyHpa = 1.5;
 const _established = 'established';
+/// The brief's block names, which the writer never writes — mirrors
+/// `brief.BRIEF_LABELS`, where the measurement is recorded.
+const List<String> briefLabels = [
+  'ISSUED', 'WINDOWS', 'CALENDAR', 'GUIDANCE', 'CALL', 'SINCE YESTERDAY', 'THUNDER', 'PEAK CAPE AHEAD',
+  'SKY BY DAY', 'SKY', 'WIND AT EACH ANCHOR', 'WIND', 'OBSERVED SO FAR', 'FOOTNOTES', 'AIR QUALITY',
+  'LOCAL MET SERVICE', 'NEXT THREE DAYS', 'DAYS AHEAD', 'MODELS TODAY', 'MODELS AT DAY', 'LARGE SCALE',
+  'BASIN PRESSURE', 'RECORD', 'REVIEW', 'DATA SUFFICIENCY', 'DRIVERS',
+];
 const _unavailable = 'Unavailable';
 const Set<String> _hiddenModels = {'olw_blend', 'olw_code_blend', 'olw_lite'};
 

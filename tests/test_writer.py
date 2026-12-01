@@ -406,3 +406,55 @@ def test_a_steady_wind_stays_locked_verbatim():
 
     assert "northerly throughout" in _locked_phrases("today", _inputs(wind_shift="northerly throughout"))
     assert _inputs().wind_shift not in _locked_phrases("today", _inputs())
+
+
+# --- the brief's block names stay in the brief — 2026-12-01 -----------------
+
+
+@pytest.mark.parametrize("section, text, label", [
+    ("extended", "NEXT THREE DAYS. Wednesday will be partly cloudy.", "NEXT THREE DAYS"),
+    ("confidence", "The CALL's high of 31°C sits between GFS and ECMWF.", "CALL"),
+    ("confidence", "DATA SUFFICIENCY indicates a settled picture.", "DATA SUFFICIENCY"),
+    ("confidence", "The RECORD shows ECMWF calls rain best here.", "RECORD"),
+    ("synoptic", "BASIN PRESSURE: near-steady over three days.", "BASIN PRESSURE"),
+])
+def test_a_brief_label_written_into_the_page_is_refused(section, text, label):
+    """Measured 2026-12-01: model write-ups carried a block name on 10 of
+    the 14 days from 11-18, "NEXT THREE DAYS" on 9 of them."""
+    i = _inputs()
+
+    defects = audit_section(section, text, _brief(i), i)
+
+    assert any(d.startswith("brief labels") and label in d for d in defects), defects
+
+
+def test_the_same_words_in_ordinary_case_pass():
+    i = _inputs()
+    text = "The call's high sits between GFS and ECMWF, and the record favours ECMWF; the UV index peaks this week."
+
+    assert audit_section("confidence", text, _brief(i), i) == []
+
+
+def test_every_block_name_the_brief_prints_is_listed():
+    """A block added to the brief without its name here would leak unseen."""
+    import re
+
+    from openlocalweather.brief import BRIEF_LABELS, recent_calls, render_drivers
+
+    i = _inputs()
+    text = _brief(i) + render_drivers(i, recent_calls({}, {}, "2026-10-07"))
+    printed = {
+        m.group(1) for m in re.finditer(r"^([A-Z][A-Z' ]*[A-Z])\b(?=[ :(+,])", text, flags=re.M)
+    }
+    unlisted = {
+        p for p in printed
+        if not any(p == l or p.startswith(l + " ") or p.endswith(" " + l) for l in BRIEF_LABELS)
+    }
+
+    assert unlisted <= {"UV", "WINAM GULF WIND"}, unlisted
+
+
+def test_the_prompt_forbids_the_block_names():
+    prompt = build_writer_prompt(SECTIONS, place="Kisumu", secondary_name="Winam Gulf", met_service_name="Kenya Met")
+
+    assert "never write a block's name" in prompt

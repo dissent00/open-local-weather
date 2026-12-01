@@ -111,6 +111,7 @@ RULES CHECKED IN CODE. A section that breaks one is dropped and the reader gets 
 3. Model names as the brief names them, never an id such as gfs_seamless; none at all in today or the secondary point's section.
 4. No pipeline words in today, extended or the secondary point's section: calibrated, consensus, pre-computed, blend, guidance, the brief.
 5. One value per quantity per section: the call's high is the day's high, said once.
+6. The brief's names in capitals (THE CALL, NEXT THREE DAYS, RECORD, REVIEW, DATA SUFFICIENCY and the rest) point you to its blocks: never write a block's name, say what it holds.
 
 $paragraphs
 
@@ -281,6 +282,13 @@ List<String> auditSection(String section, String text, String brief, BriefInputs
       for (final w in _pipelineWords) if (RegExp('\\b${RegExp.escape(w)}\\b').hasMatch(lowered)) w,
     ];
     if (found.isNotEmpty) defects.add('pipeline words: ${found.join(', ')}');
+  }
+
+  // The brief's block names in capitals (2026-12-01) — mirrors the Python check.
+  final labels = [
+    for (final l in briefLabels) if (RegExp('\\b${RegExp.escape(l)}\\b').hasMatch(body)) l,
+  ];
+  if (labels.isNotEmpty) defects.add('brief labels: ${labels.join(', ')}');
 
   // A bearing is a figure (2026-10-13) — mirrors the Python check.
   if (bearingSections.contains(section)) {
@@ -288,7 +296,6 @@ List<String> auditSection(String section, String text, String brief, BriefInputs
     final strays = {for (final m in _bearing.allMatches(body)) if (!allowed.contains(_bearingKey(m.group(0)!))) m.group(0)!}.toList()
       ..sort((a, b) => comparePython(a.toLowerCase(), b.toLowerCase()));
     if (strays.isNotEmpty) defects.add('bearings not in the brief: ${strays.join(', ')}');
-  }
   }
 
   for (final paragraph in body.split('\n\n')) {

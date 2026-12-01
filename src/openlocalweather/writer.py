@@ -22,6 +22,7 @@ from dataclasses import dataclass
 
 from openlocalweather.defaults import MM_PER_INCH
 from openlocalweather.brief import (
+    BRIEF_LABELS,
     SECTION_CONFIDENCE,
     SECTION_EXTENDED,
     SECTION_SECONDARY,
@@ -184,6 +185,7 @@ RULES CHECKED IN CODE. A section that breaks one is dropped and the reader gets 
 3. Model names as the brief names them, never an id such as gfs_seamless; none at all in today or the secondary point's section.
 4. No pipeline words in today, extended or the secondary point's section: calibrated, consensus, pre-computed, blend, guidance, the brief.
 5. One value per quantity per section: the call's high is the day's high, said once.
+6. The brief's names in capitals (THE CALL, NEXT THREE DAYS, RECORD, REVIEW, DATA SUFFICIENCY and the rest) point you to its blocks: never write a block's name, say what it holds.
 
 {paragraphs}
 
@@ -390,6 +392,10 @@ def audit_section(section: str, text: str, brief: str, inputs: BriefInputs) -> l
         words_found = [w for w in PIPELINE_WORDS if re.search(rf"\b{re.escape(w)}\b", lowered)]
         if words_found:
             defects.append("pipeline words: " + ", ".join(words_found))
+
+    labels = [l for l in BRIEF_LABELS if re.search(rf"\b{re.escape(l)}\b", body)]
+    if labels:
+        defects.append("brief labels: " + ", ".join(labels))
 
     # A BEARING IS A FIGURE — 2026-10-13. A lock on a single word cannot
     # catch "south-southwesterly" written as "southwesterly", because a

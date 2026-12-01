@@ -7330,8 +7330,8 @@ def export_writer() -> None:
         "audit_section.json",
         "audit_section",
         "The per-section audit: a heading, the word cap, figures not in the brief by unit, a locked "
-        "phrase used in part, a model id, a model name or a pipeline word in a reader's section, a shape "
-        "defect — each a short clause, in that order.",
+        "phrase used in part, a model id, a model name or a pipeline word in a reader's section, a "
+        "brief block's name in capitals, a shape defect — each a short clause, in that order.",
         [
             audit_case("the brief's figures and their conversions pass", "today", "Showers from 13:00, with a high of 31°C / 88°F and gusts to 39 km/h (21 kt)."),
             audit_case("a figure of its own", "today", f"A high near {absent}°C is likely."),
@@ -7343,6 +7343,8 @@ def export_writer() -> None:
             audit_case("a model named in today", "today", "GFS runs warm today."),
             audit_case("a model named in the outlook, as code's own does", "extended", "Only GFS, ECMWF and ICON reach past Sunday."),
             audit_case("a model id", "confidence", "The gfs_seamless model is warm."),
+            audit_case("the brief's block names in capitals", "confidence", "The CALL's high sits nearest GFS; DATA SUFFICIENCY says the RECORD is settled."),
+            audit_case("the same words in ordinary case", "confidence", "The call's high sits nearest GFS, and the record favours ECMWF."),
             audit_case("a pipeline word", "today", "The calibrated gust is 39 km/h (21 kt)."),
             audit_case("a heading", "today", "## Today\nDry."),
             audit_case("empty", "today", ""),

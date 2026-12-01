@@ -81,6 +81,18 @@ BULLETIN_MAX_CHARS = 700
 # ring's own threshold (synoptic.py).
 BASIN_STEADY_HPA = 1.5
 ESTABLISHED = "established"
+# THE BRIEF'S BLOCK NAMES, which the writer never writes — 2026-12-01.
+# Model write-ups carried one on 10 of the 14 days from 11-18: "NEXT THREE
+# DAYS." opening the outlook, "the CALL's high", "DATA SUFFICIENCY
+# indicates". The prompt names them to point at blocks; the audit refuses
+# a section that prints one in capitals. "UV" is a block name too and is
+# left out: the page says "UV index" in its own words.
+BRIEF_LABELS = (
+    "ISSUED", "WINDOWS", "CALENDAR", "GUIDANCE", "CALL", "SINCE YESTERDAY", "THUNDER", "PEAK CAPE AHEAD",
+    "SKY BY DAY", "SKY", "WIND AT EACH ANCHOR", "WIND", "OBSERVED SO FAR", "FOOTNOTES", "AIR QUALITY",
+    "LOCAL MET SERVICE", "NEXT THREE DAYS", "DAYS AHEAD", "MODELS TODAY", "MODELS AT DAY", "LARGE SCALE",
+    "BASIN PRESSURE", "RECORD", "REVIEW", "DATA SUFFICIENCY", "DRIVERS",
+)
 UNAVAILABLE = "Unavailable"
 
 
