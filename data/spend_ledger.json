@@ -299,6 +299,32 @@
       "purpose": "forecast",
       "outcome": "http_404",
       "elapsed_s": 0.119
+    },
+    {
+      "at": "2026-12-01T03:36:56.299715+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 37.697,
+      "audit": "refused: today (452 words, cap 125); unanswered: extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-12-01T03:37:34.006065+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 38.369
+    },
+    {
+      "at": "2026-12-01T03:38:12.377228+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "openai/gpt-oss-120b",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 3.094,
+      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
     }
   ]
 }
