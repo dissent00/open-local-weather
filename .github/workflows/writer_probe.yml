@@ -11,9 +11,12 @@ on:
   workflow_dispatch:
     inputs:
       link:
-        description: "A link named in location.yaml (its kind, endpoint, model and request fields); blank to name a route below"
+        description: "A link named in location.yaml, such as groq (its kind, endpoint, model and request fields); blank to name a route below"
         required: false
-        default: groq
+        # Blank by default — 2026-12-01: `gh workflow run -f link=` cannot
+        # send a blank over a default, so three probes of OpenRouter models
+        # went to Groq under its link and its model.
+        default: ""
       kind:
         description: "Link kind: openai or gemini"
         required: true
