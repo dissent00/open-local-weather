@@ -27222,6 +27222,26 @@ heading. Every figure from the brief, as now. No locked phrases, which
 produced most refusals. Interpretation allowed and asked for. No model
 ids; the credit names the model.
 
+**First backtest, 2026-12-01** (`tools/probe_discussion.py`,
+`discussion_probe.yml`; Groq gpt-oss-120b, 19 days before the probe's
+own 20-call guard stopped it). Every answer came in about a second.
+- Length: 217–289 words against 180 asked; 18 of 19 over the 220 cap.
+- Figures: 8 of 19 computed a difference of their own ("0.9 °C").
+- With length set aside, 10 of 19 passed the audit.
+- Reading them: real synthesis in places (dry despite the instability,
+  because one model in five is wet), but two of my drivers lines misread
+  on most days. "Wet models 0.5 of 4 a day, then 3 of 4" became "half a
+  model on Tuesday versus three on Wednesday", and "fewer models reach
+  Monday (3)" became "three models suggesting rain on Monday". One
+  invented mechanism ("a slower eastward retreat of the moist
+  airstream"), and the pipeline's words for a reader: "guidance members",
+  "J kg⁻¹", "the multi-model blend".
+- Proposed, not done: state the wet models per day rather than as a
+  pair's average; say that fewer models reach the last days, so they are
+  less certain; give yesterday's miss as a difference so the model need
+  not compute one; ask for about 200 words and cap at 300; forbid the
+  pipeline words as the sections do.
+
 **3. Pipeline delivery, item 194's mechanism.** A best-effort job every
 two to three hours from the forecast run to local evening, the chain in
 order under per-link daily allowances, stopping once one discussion
