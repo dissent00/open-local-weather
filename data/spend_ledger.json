@@ -316,6 +316,15 @@
       "purpose": "forecast",
       "outcome": "http_200",
       "elapsed_s": 16.25
+    },
+    {
+      "at": "2026-12-02T03:18:06.837036+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 26.892,
+      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
     }
   ]
 }
