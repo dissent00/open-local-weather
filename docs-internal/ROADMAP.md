@@ -27229,18 +27229,36 @@ own 20-call guard stopped it). Every answer came in about a second.
 - Figures: 8 of 19 computed a difference of their own ("0.9 °C").
 - With length set aside, 10 of 19 passed the audit.
 - Reading them: real synthesis in places (dry despite the instability,
-  because one model in five is wet), but two of my drivers lines misread
-  on most days. "Wet models 0.5 of 4 a day, then 3 of 4" became "half a
+  because one model in five is wet), but two of my drivers lines were
+  misread: a half-model mean on 6 of the 8 days it appeared, the reach
+  count on 16 of 19. "Wet models 0.5 of 4 a day, then 3 of 4" became "half a
   model on Tuesday versus three on Wednesday", and "fewer models reach
   Monday (3)" became "three models suggesting rain on Monday". One
   invented mechanism ("a slower eastward retreat of the moist
   airstream"), and the pipeline's words for a reader: "guidance members",
   "J kg⁻¹", "the multi-model blend".
-- Proposed, not done: state the wet models per day rather than as a
-  pair's average; say that fewer models reach the last days, so they are
-  less certain; give yesterday's miss as a difference so the model need
-  not compute one; ask for about 200 words and cap at 300; forbid the
-  pipeline words as the sections do.
+- Proposed: state the wet models per day rather than as a pair's
+  average; say that fewer models reach the last days, so they are less
+  certain; give yesterday's miss as a difference so the model need not
+  compute one; ask for about 200 words and cap at 300; forbid the
+  pipeline words as the sections do. All five shipped 2026-12-02
+  (98fe877).
+
+**Second backtest, 2026-12-02** (same 19 days; Groq run 46831605050,
+Gemini run 46831611396).
+- Gemini 3.8 Flash: 8 of 8 requests refused, HTTP 503 inside 14 s. No
+  reading of Gemini yet.
+- Groq: the two misreads are gone, 0 of 19 each. Lengths now pass.
+  7 of 19 passed; 11 were refused for "guidance" or "consensus" despite
+  the rule naming them ("model guidance thins beyond Sunday"), one for a
+  figure (4900).
+- Read: still mostly restatement. Wrong readings remain where a line
+  needs judgment: "the rain call right on 3 of the last 7 days" became
+  "spot-on" and "confidence is bolstered"; on 11-26 "called rain,
+  observed dry" became "missed rain"; a 1 °C miss became "a typical bias"
+  with no finding behind it. One more invented mechanism: a southwest
+  wind "advects drier air from the interior", where southwest of this
+  place is the lake.
 
 **3. Pipeline delivery, item 194's mechanism.** A best-effort job every
 two to three hours from the forecast run to local evening, the chain in
