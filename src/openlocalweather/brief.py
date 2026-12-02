@@ -688,7 +688,7 @@ def render_drivers(inputs: BriefInputs, recent: list[dict]) -> str:
         lines.append("  pattern: " + " ".join(inputs.synoptic_statements[:PATTERN_STATEMENTS]))
     if not lines:
         return ""
-    return "DRIVERS (code's reading of the guidance; explain these, do not list them):\n" + "\n".join(lines) + "\n"
+    return "DRIVERS (code's reading of the models; explain these, do not list them):\n" + "\n".join(lines) + "\n"
 
 
 def _setup_lines(i: BriefInputs) -> list[str]:
@@ -761,22 +761,29 @@ def _follows_lines(i: BriefInputs) -> list[str]:
     else:
         lines.append(f"    highs steady near {_num(high_a, 0)} °C")
 
+    # DAY BY DAY, NOT A TWO-DAY MEAN — the backtest of 2026-12-01: of 8
+    # days whose mean was a half, 6 answers carried it as a fraction of a
+    # model ("half a model on Tuesday", "2½ wet members") or as 1.5 mm of
+    # rain. Whole counts cannot be read that way.
     wet_a = sum(_int(d.get("wet_votes")) or 0 for d in early)
     wet_b = sum(_int(d.get("wet_votes")) or 0 for d in late)
-    per_day = lambda votes: _num(votes / 2)
+    by_day = ", ".join(f"{_int(d.get('wet_votes')) or 0} of {n} on {d.get('day_name')}" for d in early + late)
     if abs(wet_b - wet_a) / (2 * n) >= FOLLOWS_WET_SHARE:
         word = "wetter" if wet_b > wet_a else "drier"
-        lines.append(f"    wet models {per_day(wet_a)} of {n} a day, then {per_day(wet_b)} of {n}: turning {word}")
+        lines.append(f"    models bringing rain: {by_day}: turning {word}")
     else:
-        lines.append(f"    wet models steady near {per_day(wet_a)} of {n} a day")
+        lines.append(f"    models bringing rain: {by_day}: no clear change")
 
     beyond = [
         d for lead, d in sorted((k, v) for k, v in by_lead.items() if k is not None and k > FOLLOWS_LATE_LEADS[-1])
         if len(d.get("models") or []) < n
     ]
     if beyond:
-        reach = " and ".join(f"{d.get('day_name')} ({len(d.get('models') or [])})" for d in beyond)
-        lines.append(f"    beyond {late[-1].get('day_name')}: fewer models reach {reach}")
+        # Counts with their meaning beside them: "fewer models reach Monday
+        # (3)" was written as "three models suggesting rain on Monday" on
+        # 16 of 19 backtest days.
+        reach = ", ".join(f"{len(d.get('models') or [])} of {n} reach {d.get('day_name')}" for d in beyond)
+        lines.append(f"    beyond {late[-1].get('day_name')}: fewer models run that far ({reach}), so those days are less certain")
     return lines
 
 
@@ -837,6 +844,15 @@ def _yesterday_lines(recent: list[dict]) -> list[str]:
                     f"; called a high of {_num(yesterday['called_high_c'], 1)} °C, "
                     f"observed {_num(yesterday['observed_high_c'], 1)} °C"
                 )
+                # Stated, so the writer need not subtract: 8 of 19 backtest
+                # days computed a difference, which the audit refuses. Taken
+                # from the figures as printed: from the raw ones, 30.05 and
+                # 30.1 both print 30.1 and the line said "0.1 °C warmer".
+                miss = float(_num(yesterday["observed_high_c"], 1)) - float(_num(yesterday["called_high_c"], 1))
+                if _num(abs(miss), 1) == _num(0, 1):
+                    line += ", as called"
+                else:
+                    line += f", {_num(abs(miss), 1)} °C {'warmer' if miss > 0 else 'cooler'} than called"
             lines.append(line)
     scored = [
         r for r in recent if isinstance(r.get("called_rain"), bool) and isinstance(r.get("observed_rain"), bool)

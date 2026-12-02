@@ -621,11 +621,12 @@ def ask_writer(provider, system_prompt: str, user_prompt: str, accept) -> WriteU
 
 # --- the Discussion: item 200 ------------------------------------------------
 
-# About 180 words asked for, refused above 220: three short paragraphs
-# with room for the model to finish its last sentence. A first cut for
-# the backtest, to be measured against what the models write.
-DISCUSSION_WORDS = 180
-DISCUSSION_WORD_CAP = 220
+# About 200 words asked for, refused above 300. The first cut (180, cap
+# 220) was measured on 2026-12-01: gpt-oss wrote 217 to 289 words on 19
+# days, 18 over the cap, and the length was not where the drafts went
+# wrong. The cap is a runaway guard, not the target.
+DISCUSSION_WORDS = 200
+DISCUSSION_WORD_CAP = 300
 
 
 def build_discussion_prompt(place: str) -> str:
@@ -644,7 +645,8 @@ RULES CHECKED IN CODE. A discussion that breaks one is discarded.
 1. Every number you write is in the drivers, or is one of their figures converted (Celsius to Fahrenheit, km/h to knots, mm to inches) or rounded as the page shows it. Never a figure of your own.
 2. Model names as the drivers name them, never an id such as gfs_seamless.
 3. Never write the drivers' heading, DRIVERS, or quote a line's label such as "the lean" or "what follows"; say what the line holds.
-4. At most {DISCUSSION_WORD_CAP} words. Plain prose in complete sentences: no headings, lists or emojis.
+4. Never the words {", ".join(f'"{w}"' for w in PIPELINE_WORDS)}: the reader sees a forecast, not how it was made.
+5. At most {DISCUSSION_WORD_CAP} words. Plain prose in complete sentences: no headings, lists or emojis.
 
 Return JSON with one field, discussion."""
 
@@ -680,6 +682,9 @@ def audit_discussion(text: str, drivers: str) -> list[str]:
     labels = [l for l in BRIEF_LABELS if re.search(rf"\b{re.escape(l)}\b", body)]
     if labels:
         defects.append("brief labels: " + ", ".join(labels))
+    words_found = [w for w in PIPELINE_WORDS if re.search(rf"\b{re.escape(w)}\b", body.lower())]
+    if words_found:
+        defects.append("pipeline words: " + ", ".join(words_found))
 
     for paragraph in body.split("\n\n"):
         reason = phrase_defect(paragraph.strip())

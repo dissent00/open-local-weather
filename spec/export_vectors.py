@@ -7581,6 +7581,13 @@ def export_drivers() -> None:
             case("thunder record while convective", instability=stormy, review_findings=[storm_finding]),
             case("no thunder today", instability={**stormy, "convective": False}, review_findings=[storm_finding]),
             case("yesterday not yet observed", recent_days=recent_calls({"2026-10-06": called(True, 30.5)}, {}, "2026-10-07")),
+            case("yesterday cooler than called", recent_days=recent_calls(
+                {"2026-10-06": called(True, 30.0)}, {"2026-10-06": {"rain": True, "high_c": 28.8}}, "2026-10-07")),
+            case("yesterday as called", recent_days=recent_calls(
+                {"2026-10-06": called(True, 30.0)}, {"2026-10-06": {"rain": True, "high_c": 30.04}}, "2026-10-07")),
+            # Both print 30.1, so the line says "as called", not "0.1 warmer".
+            case("yesterday's miss on a rounding edge", recent_days=recent_calls(
+                {"2026-10-06": called(True, 30.05)}, {"2026-10-06": {"rain": True, "high_c": 30.1}}, "2026-10-07")),
             case("no record at all", recent_days=[]),
             {"name": "nothing to say", "input": {"inputs": BriefInputs().to_json(), "recent": []},
              "expected": render_drivers(BriefInputs(), [])},

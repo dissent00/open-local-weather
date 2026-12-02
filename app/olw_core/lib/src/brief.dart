@@ -741,7 +741,7 @@ String renderDrivers(BriefInputs inputs, List<Map<String, Object?>> recent) {
     lines.add('  pattern: ${inputs.synopticStatements.take(_patternStatements).join(' ')}');
   }
   if (lines.isEmpty) return '';
-  return "DRIVERS (code's reading of the guidance; explain these, do not list them):\n${lines.join('\n')}\n";
+  return "DRIVERS (code's reading of the models; explain these, do not list them):\n${lines.join('\n')}\n";
 }
 
 _Row _todayCall(BriefInputs i) => _map(i.servedCall?['today_properties']) ?? const {};
@@ -833,12 +833,13 @@ List<String> _followsLines(BriefInputs i) {
 
   final wetA = early.fold<int>(0, (sum, d) => sum + (_int(d!['wet_votes']) ?? 0));
   final wetB = late.fold<int>(0, (sum, d) => sum + (_int(d!['wet_votes']) ?? 0));
-  String perDay(int votes) => _num(votes / 2);
+  // Day by day, not a two-day mean: see brief.py.
+  final byDay = [for (final d in [...early, ...late]) '${_int(d!['wet_votes']) ?? 0} of $n on ${d['day_name']}'].join(', ');
   if ((wetB - wetA).abs() / (2 * n) >= _followsWetShare) {
     final word = wetB > wetA ? 'wetter' : 'drier';
-    lines.add('    wet models ${perDay(wetA)} of $n a day, then ${perDay(wetB)} of $n: turning $word');
+    lines.add('    models bringing rain: $byDay: turning $word');
   } else {
-    lines.add('    wet models steady near ${perDay(wetA)} of $n a day');
+    lines.add('    models bringing rain: $byDay: no clear change');
   }
 
   final leads = [for (final k in byLead.keys) if (k != null && k > _followsLateLeads.last) k]..sort();
@@ -847,8 +848,8 @@ List<String> _followsLines(BriefInputs i) {
       if ((byLead[k]!['models'] as List? ?? const []).length < n) byLead[k]!,
   ];
   if (beyond.isNotEmpty) {
-    final reach = beyond.map((d) => "${d['day_name']} (${(d['models'] as List? ?? const []).length})").join(' and ');
-    lines.add('    beyond ${late.last!['day_name']}: fewer models reach $reach');
+    final reach = beyond.map((d) => "${(d['models'] as List? ?? const []).length} of $n reach ${d['day_name']}").join(', ');
+    lines.add('    beyond ${late.last!['day_name']}: fewer models run that far ($reach), so those days are less certain');
   }
   return lines;
 }
@@ -930,6 +931,13 @@ List<String> _yesterdayLines(List<Map<String, Object?>> recent) {
       if (yesterday['called_high_c'] != null && yesterday['observed_high_c'] != null) {
         line += '; called a high of ${_num(yesterday['called_high_c'], 1)} °C, '
             'observed ${_num(yesterday['observed_high_c'], 1)} °C';
+        // From the figures as printed: see brief.py.
+        final miss = double.parse(_num(yesterday['observed_high_c'], 1)) - double.parse(_num(yesterday['called_high_c'], 1));
+        if (_num(miss.abs(), 1) == _num(0, 1)) {
+          line += ', as called';
+        } else {
+          line += ', ${_num(miss.abs(), 1)} °C ${miss > 0 ? 'warmer' : 'cooler'} than called';
+        }
       }
       lines.add(line);
     }

@@ -51,8 +51,8 @@ def test_what_follows_compares_days_one_and_two_with_four_and_five():
     # Days 6 and 7, cold and dry with fewer models, do not move the figures.
     assert _follows() == [
         "highs steady near 30 °C",
-        "wet models steady near 3 of 4 a day",
-        "beyond Monday: fewer models reach Tuesday (3) and Wednesday (2)",
+        "models bringing rain: 3 of 4 on Thursday, 3 of 4 on Friday, 3 of 4 on Sunday, 3 of 4 on Monday: no clear change",
+        "beyond Monday: fewer models run that far (3 of 4 reach Tuesday, 2 of 4 reach Wednesday), so those days are less certain",
     ]
 
 
@@ -63,13 +63,13 @@ def test_highs_turn_at_two_degrees():
 
 
 def test_the_wet_share_turns_at_three_model_days_in_eight():
-    assert _follows(early_wet=4, late_wet=3)[1] == "wet models steady near 4 of 4 a day"
+    assert _follows(early_wet=4, late_wet=3)[1].endswith("3 of 4 on Monday: no clear change")
     # 4+4 against 2+3: three model-days of eight.
     days = _days(early_wet=4, late_wet=2)
     days[4]["wet_votes"] = 3
     lines = [l.strip() for l in render_drivers(_inputs(extended_days=days), []).splitlines()]
-    assert "wet models 4 of 4 a day, then 2.5 of 4: turning drier" in lines
-    assert _follows(early_wet=1, late_wet=3)[1] == "wet models 1 of 4 a day, then 3 of 4: turning wetter"
+    assert "models bringing rain: 4 of 4 on Thursday, 4 of 4 on Friday, 2 of 4 on Sunday, 3 of 4 on Monday: turning drier" in lines
+    assert _follows(early_wet=1, late_wet=3)[1].endswith("3 of 4 on Monday: turning wetter")
 
 
 def test_no_comparison_across_different_model_sets():
@@ -80,7 +80,7 @@ def test_no_comparison_across_different_model_sets():
 
 
 def test_no_beyond_line_when_every_model_reaches_the_end():
-    assert _follows(day6_models=FOUR, day7_models=FOUR)[-1].startswith("wet models")
+    assert _follows(day6_models=FOUR, day7_models=FOUR)[-1].startswith("models bringing rain")
 
 
 def test_the_lean_names_the_nearest_model_and_its_highs_record():
@@ -145,9 +145,20 @@ def test_yesterday_shows_the_score_and_the_station_beside_it():
 
     assert (
         "  yesterday: called rain, observed dry (0.3 mm), the station reporting rain and thunder; "
-        "called a high of 30.5 °C, observed 31.4 °C"
+        "called a high of 30.5 °C, observed 31.4 °C, 0.9 °C warmer than called"
     ) in text
     assert "  the rain call: right on 1 of the last 2 days observed" in text, "an unobserved day is not scored"
+
+
+def test_yesterday_states_the_miss_on_the_high():
+    """Stated, so the writer need not subtract: the backtest of 2026-12-01
+    computed a difference on 8 of 19 days, and the audit refuses one."""
+    def line(called, observed):
+        recent = recent_calls({"2026-11-23": _entry(True, called)}, {"2026-11-23": {"rain": True, "high_c": observed}}, "2026-11-24")
+        return render_drivers(_inputs(), recent).split("observed ")[-1].splitlines()[0]
+
+    assert line(30.0, 28.8) == "28.8 °C, 1.2 °C cooler than called"
+    assert line(30.0, 30.04) == "30.0 °C, as called"
 
 
 def test_yesterday_not_yet_observed():

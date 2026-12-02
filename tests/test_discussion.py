@@ -24,6 +24,7 @@ def test_a_discussion_from_the_drivers_passes():
     ("A high near 35°C.", "figures not in the drivers"),
     ("The gfs_seamless model is warm.", "names a model id"),
     ("The DRIVERS show storms.", "brief labels"),
+    ("The multi-model blend keeps it dry.", "pipeline words"),
     ("## Today\nStorms.", "carries a heading"),
     ("", "empty"),
     ("Storms, with , and thunder.", "shape"),
