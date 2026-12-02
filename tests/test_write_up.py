@@ -166,7 +166,8 @@ def test_every_link_may_write_under_the_live_config(tmp_path, wired):
     _run(tmp_path)
 
     [providers] = wired["providers"]
-    assert [getattr(p, "kind", p) for p in providers] == ["gemini", "gemini", "openai", "openai"]
+    # Two gateway links since 2026-12-02; `job` drops the judgment's.
+    assert [getattr(p, "kind", p) for p in providers] == ["gemini", "gemini", "openai", "openai", "openai"]
 
 
 def test_a_thin_answer_is_refused_and_the_floor_stays(tmp_path, wired, capsys):

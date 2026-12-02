@@ -267,10 +267,27 @@ location:
       # is the order this project walks between VENDORS; this order never
       # leaves the gateway. A mapping entry names its own list: the
       # top-level `llm_fallback_models` serves bare-string entries only.
-      fallback_models:
-        - "dots-studio/dots-3-note-preview:free"
+      # TWO LINKS ON ONE KEY, ONE JOB EACH — 2026-12-02, the operator's
+      # call. nex-n2.5-pro (LLM_MODEL) and dots-3-note were withdrawn from
+      # OpenRouter's free set by 2026-11-30 and every request 404'd. Probed
+      # 11-30 to 12-01 on the free models that advertise structured
+      # outputs: ernie returned the judgment's shape (one day probed) and
+      # passed 6 of 18 write-up sections; nemotron-3.5-super-vl passed 24
+      # of 24 sections at about 140 s each and returned invalid JSON for
+      # the judgment. So each link names its model and its job, and
+      # LLM_MODEL is no longer read.
+      name: openrouter-judgment
+      model: "baidu/ernie-5.5-flash-preview:free"
+      calls: [judgment]
+    - kind: openai
+      name: openrouter-write-up
+      model: "nvidia/nemotron-3.5-super-vl:free"
+      calls: [write_up]
+      max_attempts: 1
 
   # ABOUT THAT LIST. Kept here, with the entry it belongs to above.
+  # HISTORY since 2026-12-02: the two OpenRouter links above replaced
+  # this list and LLM_MODEL; what follows records why it was chosen.
   #
   # ALL THREE ARE FREE TIERS and none is Gemini 3.6 Flash's equal; that was
   # understood when they were chosen. Checked against OpenRouter's live model

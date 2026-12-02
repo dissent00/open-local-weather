@@ -207,13 +207,14 @@ def test_the_live_config_can_carry_one(tmp_path):
     # 2026-10-10 (item 192) and already carries its own name.
     assert "    - kind: openai\n" in src
     head, marker, tail = src.rpartition("    - kind: openai\n")
-    src = head + marker + "      name: openrouter\n      env_prefix: OPENROUTER\n      max_calls_per_24h: 50\n" + tail
+    # Named since 2026-12-02, so this adds only the namespace and the cap.
+    src = head + marker + "      env_prefix: OPENROUTER\n      max_calls_per_24h: 50\n" + tail
     path = tmp_path / "location.yaml"
     path.write_text(src)
 
     cfg = load_location_config(str(path))
     # By name: the live list holds other mapping entries since item 186.
-    entry = next(e for e in cfg.llm_providers if not isinstance(e, str) and e.name == "openrouter")
+    entry = next(e for e in cfg.llm_providers if not isinstance(e, str) and e.name == "openrouter-write-up")
     assert entry.max_calls_per_24h == 50
 
 

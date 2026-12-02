@@ -341,8 +341,9 @@ def test_the_health_check_spends_no_gemini_call(monkeypatch, tmp_path):
     # THE GATEWAY ALONE since the queue left the chain (2026-09-30), and no
     # direct Gemini (the operator, 2026-09-29): the check spends none of the
     # user's Gemini calls. It still asks about the configured Gemini model,
-    # not the gateway's that now leads the chain.
-    assert asked == [("gemini-3.6-flash", ["OpenAICompatProvider"])], asked
+    # not the gateway's that now leads the chain. Two gateway links since
+    # 2026-12-02, one model each.
+    assert asked == [("gemini-3.6-flash", ["OpenAICompatProvider", "OpenAICompatProvider"])], asked
 
 
 def _observed_at(offset_hours):
@@ -444,7 +445,7 @@ def test_the_live_config_is_what_we_think_it_is():
     # when it can and the gateway takes what it sheds. Item 186, 2026-09-30:
     # one run a day, the queue gone, Gemini direct three times per call, 3
     # and 10 minutes apart.
-    direct, newer, groq, gateway = live.llm_providers
+    direct, newer, groq, gateway, gateway_writer = live.llm_providers
     assert (direct.kind, direct.max_attempts, direct.retry_delays_s) == ("gemini", 3, [180, 420])
     # PER PROCESS: a write-up's tries; the forecast run sends one request
     # since item 189.
@@ -469,23 +470,21 @@ def test_the_live_config_is_what_we_think_it_is():
     # THE GATEWAY WRITES, ONE TRY PER CHANCE — 2026-10-02. Its 1700 s
     # deadline times four tries would hold the runner for two hours.
     assert (gateway.kind, gateway.max_attempts) == ("openai", 1)
-    # The three the operator chose on 2026-09-21, from OpenRouter's live free
-    # list. Pinned by NAME because a typo in a model id is a run that fails at
-    # the gateway, on the day the primary was already down.
-    # THE SECOND TRY. The first is `LLM_MODEL`, which the request prepends —
-    # naming it here too sends it twice, and it did: nex-n2.5-pro became
-    # `LLM_MODEL` and stayed in this list, so the gateway was sent
-    # [nex, dots-3-note, nex] until item 184. It carries `structured_outputs`
-    # and `response_format` on OpenRouter's list, which is what
-    # `require_parameters` restricts routing to; `gemma-4-31b` was dropped
-    # 2026-09-22 for advertising only the second.
-    # ON THE ENTRY since 2026-10-02: a mapping entry names its own models,
-    # and the top-level list serves bare-string entries only.
-    assert gateway.fallback_models == ["dots-studio/dots-3-note-preview:free"]
+    # ONE MODEL PER JOB ON ONE KEY — 2026-12-02, the operator's call, after
+    # nex and dots-3-note left the free set. Pinned by NAME because a typo
+    # in a model id is a run that fails at the gateway, on the day the
+    # primary was already down.
+    assert (gateway.name, gateway.model, gateway.calls) == (
+        "openrouter-judgment", "baidu/ernie-5.5-flash-preview:free", ["judgment"]
+    )
+    assert (gateway_writer.kind, gateway_writer.name, gateway_writer.model, gateway_writer.calls) == (
+        "openai", "openrouter-write-up", "nvidia/nemotron-3.5-super-vl:free", ["write_up"]
+    )
+    assert gateway_writer.max_attempts == 1
     # FREE TIERS ONLY — the operator's constraint, so that anyone can run
     # this configuration without an account that bills. A paid id landing
     # here should be a deliberate decision, not a drift.
-    assert all(m.endswith(":free") for m in gateway.fallback_models)
+    assert all(e.model.endswith(":free") for e in (gateway, gateway_writer))
     # The gateway may write — operator, 2026-10-02, reversing 2026-09-25
     # (item 180): the forecast is published first since item 189, and on
     # the first live day Gemini refused all seven requests while the
