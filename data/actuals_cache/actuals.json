@@ -4756,11 +4756,11 @@
       "station_peak_wind_kmh": 22.22,
       "station_peak_gust_kmh": null,
       "station_wind_direction_deg": {
-        "12": 230.0,
-        "18": 240.0
+        "12": 210.0,
+        "18": 270.0
       },
       "cloud_cover_pct": 85.5,
-      "station_cloud_oktas": 2.9,
+      "station_cloud_oktas": 3.3,
       "lightning": null,
       "provenance": {
         "rain": "era5_archive",
@@ -4795,14 +4795,15 @@
       "precipitation_onset": null,
       "station_high_c": 33.0,
       "station_low_c": 21.0,
-      "station_peak_wind_kmh": 18.52,
+      "station_peak_wind_kmh": 20.37,
       "station_peak_gust_kmh": null,
       "station_wind_direction_deg": {
         "3": 60.0,
+        "12": 230.0,
         "18": 250.0
       },
       "cloud_cover_pct": 61.2,
-      "station_cloud_oktas": 2.1,
+      "station_cloud_oktas": 2.9,
       "lightning": null,
       "provenance": {
         "rain": "era5_archive",
@@ -4834,13 +4835,16 @@
       "thunder": false,
       "precipitation": false,
       "precipitation_onset": null,
-      "station_high_c": 31.0,
+      "station_high_c": 32.0,
       "station_low_c": 20.0,
-      "station_peak_wind_kmh": 20.37,
+      "station_peak_wind_kmh": 22.22,
       "station_peak_gust_kmh": null,
-      "station_wind_direction_deg": null,
+      "station_wind_direction_deg": {
+        "12": 230.0,
+        "18": 90.0
+      },
       "cloud_cover_pct": 83.7,
-      "station_cloud_oktas": 3.0,
+      "station_cloud_oktas": 3.8,
       "lightning": null,
       "provenance": {
         "rain": "era5_archive",
@@ -4856,7 +4860,8 @@
         "station_cloud_oktas": "metar_station",
         "station_high_c": "metar_station",
         "station_low_c": "metar_station",
-        "station_peak_wind_kmh": "metar_station"
+        "station_peak_wind_kmh": "metar_station",
+        "station_wind_direction_deg": "metar_station"
       }
     },
     "2026-12-03": {
@@ -4870,18 +4875,18 @@
       "precip_mm": 1.0,
       "thunder": true,
       "precipitation": true,
-      "precipitation_onset": "19:00",
+      "precipitation_onset": "18:30",
       "station_high_c": 33.0,
       "station_low_c": 19.0,
-      "station_peak_wind_kmh": 27.78,
-      "station_peak_gust_kmh": 46.3,
+      "station_peak_wind_kmh": 33.34,
+      "station_peak_gust_kmh": 51.86,
       "station_wind_direction_deg": {
         "3": 300.0,
         "12": 230.0,
-        "18": 280.0
+        "18": 180.0
       },
       "cloud_cover_pct": 83.7,
-      "station_cloud_oktas": 6.0,
+      "station_cloud_oktas": 5.9,
       "lightning": null,
       "provenance": {
         "rain": "era5_archive",
@@ -4915,17 +4920,17 @@
       "precip_mm": 6.4,
       "thunder": true,
       "precipitation": true,
-      "precipitation_onset": "21:00",
+      "precipitation_onset": "20:30",
       "station_high_c": 29.0,
       "station_low_c": 19.0,
       "station_peak_wind_kmh": 22.22,
       "station_peak_gust_kmh": null,
       "station_wind_direction_deg": {
-        "12": 230.0,
-        "18": 230.0
+        "12": 220.0,
+        "18": 250.0
       },
       "cloud_cover_pct": 97.8,
-      "station_cloud_oktas": 4.9,
+      "station_cloud_oktas": 4.8,
       "lightning": null,
       "provenance": {
         "rain": "era5_archive",
@@ -4964,10 +4969,53 @@
       "station_peak_wind_kmh": 25.93,
       "station_peak_gust_kmh": null,
       "station_wind_direction_deg": {
-        "12": 220.0
+        "12": 220.0,
+        "18": 250.0
       },
       "cloud_cover_pct": 78.6,
-      "station_cloud_oktas": 3.9,
+      "station_cloud_oktas": 4.0,
+      "lightning": null,
+      "provenance": {
+        "rain": "era5_archive",
+        "high_c": "era5_archive",
+        "low_c": "era5_archive",
+        "peak_wind_kmh": "era5_archive",
+        "sustained_wind_kmh": "era5_archive",
+        "mslp_trend": "era5_archive",
+        "onset_hour": "era5_archive",
+        "precip_mm": "era5_archive",
+        "cloud_cover_pct": "era5_archive",
+        "thunder": "metar_station",
+        "precipitation": "metar_station",
+        "station_cloud_oktas": "metar_station",
+        "station_high_c": "metar_station",
+        "station_low_c": "metar_station",
+        "station_peak_wind_kmh": "metar_station",
+        "station_wind_direction_deg": "metar_station"
+      }
+    },
+    "2026-12-06": {
+      "rain": true,
+      "high_c": 30.3,
+      "low_c": 19.0,
+      "peak_wind_kmh": 42.5,
+      "sustained_wind_kmh": 22.2,
+      "mslp_trend": -0.7000000000000455,
+      "onset_hour": "00:00",
+      "precip_mm": 6.6,
+      "thunder": false,
+      "precipitation": false,
+      "precipitation_onset": null,
+      "station_high_c": 31.0,
+      "station_low_c": 20.0,
+      "station_peak_wind_kmh": 16.67,
+      "station_peak_gust_kmh": null,
+      "station_wind_direction_deg": {
+        "3": 40.0,
+        "12": 210.0
+      },
+      "cloud_cover_pct": 77.4,
+      "station_cloud_oktas": 3.8,
       "lightning": null,
       "provenance": {
         "rain": "era5_archive",
@@ -8645,6 +8693,38 @@
       "station_peak_gust_kmh": null,
       "station_wind_direction_deg": null,
       "cloud_cover_pct": 77.9,
+      "station_cloud_oktas": null,
+      "lightning": null,
+      "provenance": {
+        "rain": "era5_archive",
+        "high_c": "era5_archive",
+        "low_c": "era5_archive",
+        "peak_wind_kmh": "era5_archive",
+        "sustained_wind_kmh": "era5_archive",
+        "mslp_trend": "era5_archive",
+        "onset_hour": "era5_archive",
+        "precip_mm": "era5_archive",
+        "cloud_cover_pct": "era5_archive"
+      }
+    },
+    "2026-12-06": {
+      "rain": true,
+      "high_c": 28.0,
+      "low_c": 19.2,
+      "peak_wind_kmh": 38.2,
+      "sustained_wind_kmh": 21.7,
+      "mslp_trend": -0.7999999999999545,
+      "onset_hour": "00:00",
+      "precip_mm": 10.2,
+      "thunder": null,
+      "precipitation": null,
+      "precipitation_onset": null,
+      "station_high_c": null,
+      "station_low_c": null,
+      "station_peak_wind_kmh": null,
+      "station_peak_gust_kmh": null,
+      "station_wind_direction_deg": null,
+      "cloud_cover_pct": 78.5,
       "station_cloud_oktas": null,
       "lightning": null,
       "provenance": {

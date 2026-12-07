@@ -2,40 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-11-29T03:02:42.221602+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "timeout",
-      "elapsed_s": 90.109
-    },
-    {
-      "at": "2026-11-29T03:07:12.333793+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 23.235,
-      "audit": "passed: today; unanswered: extended, severe, secondary, synoptic, confidence"
-    },
-    {
-      "at": "2026-11-29T03:07:35.576006+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.8-flash",
-      "purpose": "write-up",
-      "outcome": "timeout",
-      "elapsed_s": 90.119
-    },
-    {
-      "at": "2026-11-29T03:09:05.697330+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "openai/gpt-oss-120b",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 3.024,
-      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
-    },
-    {
       "at": "2026-11-30T03:02:07.266104+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -294,6 +260,14 @@
       "outcome": "http_200",
       "elapsed_s": 30.399,
       "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-12-07T03:01:50.221580+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "forecast",
+      "outcome": "http_200",
+      "elapsed_s": 51.462
     }
   ]
 }
