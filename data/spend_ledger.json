@@ -295,6 +295,41 @@
       "purpose": "forecast",
       "outcome": "http_200",
       "elapsed_s": 20.113
+    },
+    {
+      "at": "2026-12-09T03:02:18.782475+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 45.362,
+      "audit": "refused: today (carries a heading); unanswered: extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-12-09T03:03:04.185478+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 6.619
+    },
+    {
+      "at": "2026-12-09T03:03:10.807735+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "openai/gpt-oss-120b",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 2.103,
+      "audit": "passed: today, severe, secondary, synoptic; refused: extended (brief labels: NEXT THREE DAYS); confidence (brief labels: CALL, REVIEW, DATA SUFFICIENCY)"
+    },
+    {
+      "at": "2026-12-09T03:03:12.926263+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 92.847,
+      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
     }
   ]
 }
