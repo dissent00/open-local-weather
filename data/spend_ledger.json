@@ -2,56 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-01T03:36:36.171128+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "forecast",
-      "outcome": "http_503",
-      "elapsed_s": 5.208
-    },
-    {
-      "at": "2026-12-01T03:36:41.383493+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.8-flash",
-      "purpose": "forecast",
-      "outcome": "http_503",
-      "elapsed_s": 11.711
-    },
-    {
-      "at": "2026-12-01T03:36:53.099028+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "nex-agi/nex-n2.5-pro:free",
-      "purpose": "forecast",
-      "outcome": "http_404",
-      "elapsed_s": 0.119
-    },
-    {
-      "at": "2026-12-01T03:36:56.299715+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 37.697,
-      "audit": "refused: today (452 words, cap 125); unanswered: extended, severe, secondary, synoptic, confidence"
-    },
-    {
-      "at": "2026-12-01T03:37:34.006065+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.8-flash",
-      "purpose": "write-up",
-      "outcome": "http_503",
-      "elapsed_s": 38.369
-    },
-    {
-      "at": "2026-12-01T03:38:12.377228+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "openai/gpt-oss-120b",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 3.094,
-      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
-    },
-    {
       "at": "2026-12-02T03:17:48.577823+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -337,6 +287,14 @@
       "outcome": "http_200",
       "elapsed_s": 189.843,
       "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-12-09T03:01:55.849823+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "forecast",
+      "outcome": "http_200",
+      "elapsed_s": 20.113
     }
   ]
 }
