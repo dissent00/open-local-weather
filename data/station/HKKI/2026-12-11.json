@@ -1,0 +1,17 @@
+{
+ "station": "HKKI",
+ "columns": [
+  "valid",
+  "metar",
+  "tmpf",
+  "sknt"
+ ],
+ "rows": [
+  [
+   "2026-12-11 01:00",
+   "HKKI 110100Z 27002KT CAVOK 20/17 Q1016",
+   "68.00",
+   "2.00"
+  ]
+ ]
+}
