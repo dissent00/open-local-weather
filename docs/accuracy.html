@@ -25,249 +25,244 @@
   <p class="meta">How well each forecast model has actually performed <em>here</em>, scored against observed conditions. Every figure on this page is recomputed from the raw committed record on each run &mdash; nothing is carried forward, so anything here can be re-derived from <a href="https://github.com/dissent00/open-local-weather">the repository</a>.</p>
 
   <h2>How much data is behind this</h2>
-  <p class="sufficiency">Reviewed 118 day(s) of stored forecasts (2026-08-11 to 2026-12-11), of which 122 have observations to score against. Day+0: 82 check(s) for the least-covered model — a settled picture. (Coverage at Day+0 is uneven: kenya_met, olw_blend, olw_code_blend have fewer than the 116 check(s) the other models have, so any comparison at this lead time is not like-for-like.) Day+3: 48 check(s) for the least-covered model — a settled picture. (Coverage at Day+3 is uneven: kenya_met, olw_blend, olw_code_blend have fewer than the 114 check(s) the other models have, so any comparison at this lead time is not like-for-like.) Day+7: 73 check(s) for the least-covered model — a settled picture. (Coverage at Day+7 is uneven: olw_blend, olw_code_blend have fewer than the 110 check(s) the other models have, so any comparison at this lead time is not like-for-like.) (icon_seamless, kenya_met, ukmo_seamless do not forecast at Day+7 and are not included in the figure above.) best_match&#39;s rain probability is ecmwf_ifs025&#39;s under a second name (measured identical on every stored row; re-checked weekly), so its Brier figures repeat ecmwf_ifs025&#39;s — weigh them once.</p>
+  <p class="sufficiency">Reviewed 119 day(s) of stored forecasts (2026-08-11 to 2026-12-12), of which 123 have observations to score against. Day+0: 83 check(s) for the least-covered model — a settled picture. (Coverage at Day+0 is uneven: kenya_met, olw_blend, olw_code_blend have fewer than the 117 check(s) the other models have, so any comparison at this lead time is not like-for-like.) Day+3: 49 check(s) for the least-covered model — a settled picture. (Coverage at Day+3 is uneven: kenya_met, olw_blend, olw_code_blend have fewer than the 115 check(s) the other models have, so any comparison at this lead time is not like-for-like.) Day+7: 74 check(s) for the least-covered model — a settled picture. (Coverage at Day+7 is uneven: olw_blend, olw_code_blend have fewer than the 111 check(s) the other models have, so any comparison at this lead time is not like-for-like.) (icon_seamless, kenya_met, ukmo_seamless do not forecast at Day+7 and are not included in the figure above.) best_match&#39;s rain probability is ecmwf_ifs025&#39;s under a second name (measured identical on every stored row; re-checked weekly), so its Brier figures repeat ecmwf_ifs025&#39;s — weigh them once.</p>
 
   <h2>What the record supports</h2>
   <ul class="findings">
     <li>
       <span class="claim">At Day+0, no model is meaningfully better than the others here yet.</span>
-      <span class="evidence">Best-to-worst spread is only 12 points across 8 models with enough checks to compare, within the 15-point noise floor.</span>
-      <span class="confidence confidence-established">established &middot; 82 checks</span>
+      <span class="evidence">Best-to-worst spread is only 13 points across 8 models with enough checks to compare, within the 15-point noise floor.</span>
+      <span class="confidence confidence-established">established &middot; 83 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, gfs_seamless slightly over-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error -0.6°C across 116 checks, 5.0 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error -0.6°C across 117 checks, 5.1 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, gfs_seamless slightly under-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error +0.3°C across 116 checks, 3.5 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error +0.3°C across 117 checks, 3.3 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, gfs_seamless systematically under-forecasts peak wind here.</span>
-      <span class="evidence">Mean error +17.6 km/h across 116 checks, 19.7 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error +17.7 km/h across 117 checks, 19.9 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, gfs_seamless slightly over-forecasts cloud cover here.</span>
-      <span class="evidence">Mean error -9.5 points across 86 checks, 5.1 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 86 checks</span>
+      <span class="evidence">Mean error -9.5 points across 87 checks, 5.1 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 87 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, ecmwf_ifs025 slightly under-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error +0.8°C across 116 checks, 8.2 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error +0.8°C across 117 checks, 8.2 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, ecmwf_ifs025 systematically under-forecasts peak wind here.</span>
-      <span class="evidence">Mean error +10.4 km/h across 116 checks, 18.8 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error +10.4 km/h across 117 checks, 19.0 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, icon_seamless slightly under-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error +0.8°C across 116 checks, 7.3 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error +0.8°C across 117 checks, 7.3 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, icon_seamless systematically over-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error -2.1°C across 116 checks, 23.9 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error -2.2°C across 117 checks, 24.1 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, icon_seamless systematically under-forecasts peak wind here.</span>
-      <span class="evidence">Mean error +9.3 km/h across 116 checks, 15.5 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error +9.3 km/h across 117 checks, 15.6 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, icon_seamless slightly over-forecasts cloud cover here.</span>
-      <span class="evidence">Mean error -14.5 points across 86 checks, 6.9 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 86 checks</span>
+      <span class="evidence">Mean error -14.3 points across 87 checks, 6.8 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 87 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, ukmo_seamless slightly under-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error +0.4°C across 116 checks, 4.1 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error +0.4°C across 117 checks, 4.0 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, ukmo_seamless systematically under-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error +1.4°C across 116 checks, 16.8 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error +1.4°C across 117 checks, 16.8 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, ukmo_seamless systematically under-forecasts peak wind here.</span>
-      <span class="evidence">Mean error +13.0 km/h across 116 checks, 21.7 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error +13.1 km/h across 117 checks, 21.9 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, ukmo_seamless systematically under-forecasts cloud cover here.</span>
-      <span class="evidence">Mean error +27.4 points across 86 checks, 11.7 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 86 checks</span>
+      <span class="evidence">Mean error +27.5 points across 87 checks, 11.8 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 87 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, best_match slightly under-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error +0.3°C across 116 checks, 4.2 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
-    </li>
-    <li>
-      <span class="claim">At Day+0, best_match slightly under-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error +0.1°C across 116 checks, 2.1 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 116 checks</span>
+      <span class="evidence">Mean error +0.3°C across 117 checks, 4.3 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 117 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, olw_blend slightly under-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error +0.3°C across 91 checks, 4.0 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 91 checks</span>
+      <span class="evidence">Mean error +0.3°C across 92 checks, 3.9 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 92 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, olw_blend slightly under-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error +0.2°C across 91 checks, 3.6 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 91 checks</span>
+      <span class="evidence">Mean error +0.2°C across 92 checks, 3.6 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 92 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, kenya_met slightly under-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error +0.5°C across 82 checks, 3.2 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 82 checks</span>
+      <span class="evidence">Mean error +0.5°C across 83 checks, 3.1 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 83 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, gfs_seamless does not see this location&#39;s thunderstorms coming.</span>
-      <span class="evidence">Its CAPE stayed below the convective threshold on 38 of 47 days the station observed thunder.</span>
-      <span class="confidence confidence-established">established &middot; 47 checks</span>
+      <span class="evidence">Its CAPE stayed below the convective threshold on 39 of 48 days the station observed thunder.</span>
+      <span class="confidence confidence-established">established &middot; 48 checks</span>
     </li>
     <li>
       <span class="claim">At Day+0, olw_code_blend beats the best trivial baseline.</span>
-      <span class="evidence">persistence 78/116 (67%), the best of 2 trivial baseline(s); a model has to clear it by more than the 15-point noise floor to count. Clearing it: olw_code_blend 83%.</span>
-      <span class="confidence confidence-established">established &middot; 106 checks</span>
+      <span class="evidence">persistence 78/117 (67%), the best of 2 trivial baseline(s); a model has to clear it by more than the 15-point noise floor to count. Clearing it: olw_code_blend 83%.</span>
+      <span class="confidence confidence-established">established &middot; 107 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, olw_blend is the strongest rain caller here and kenya_met the weakest.</span>
-      <span class="evidence">olw_blend 63/80 (79%) vs kenya_met 28/48 (58%); a 20-point gap, above the 15-point noise floor.</span>
-      <span class="confidence confidence-established">established &middot; 48 checks</span>
+      <span class="evidence">olw_blend 64/81 (79%) vs kenya_met 29/49 (59%); a 20-point gap, above the 15-point noise floor.</span>
+      <span class="confidence confidence-established">established &middot; 49 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, gfs_seamless slightly over-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error -0.9°C across 114 checks, 5.1 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 114 checks</span>
+      <span class="evidence">Mean error -0.9°C across 115 checks, 5.1 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 115 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, gfs_seamless slightly under-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error +0.3°C across 114 checks, 2.8 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 114 checks</span>
+      <span class="evidence">Mean error +0.2°C across 115 checks, 2.7 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 115 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, gfs_seamless systematically under-forecasts peak wind here.</span>
-      <span class="evidence">Mean error +16.2 km/h across 114 checks, 20.7 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 114 checks</span>
+      <span class="evidence">Mean error +16.3 km/h across 115 checks, 20.9 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 115 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, gfs_seamless slightly over-forecasts cloud cover here.</span>
-      <span class="evidence">Mean error -11.1 points across 75 checks, 4.0 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 75 checks</span>
+      <span class="evidence">Mean error -10.7 points across 76 checks, 4.0 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 76 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, ecmwf_ifs025 slightly under-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error +0.4°C across 114 checks, 3.0 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 114 checks</span>
+      <span class="evidence">Mean error +0.4°C across 115 checks, 2.8 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 115 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, ecmwf_ifs025 slightly under-forecasts peak wind here.</span>
-      <span class="evidence">Mean error +7.6 km/h across 114 checks, 12.6 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 114 checks</span>
+      <span class="evidence">Mean error +7.5 km/h across 115 checks, 12.6 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 115 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, icon_seamless slightly under-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error +0.7°C across 114 checks, 5.4 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 114 checks</span>
+      <span class="evidence">Mean error +0.7°C across 115 checks, 5.3 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 115 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, icon_seamless systematically over-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error -2.5°C across 114 checks, 27.3 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 114 checks</span>
+      <span class="evidence">Mean error -2.5°C across 115 checks, 27.6 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 115 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, icon_seamless systematically under-forecasts peak wind here.</span>
-      <span class="evidence">Mean error +10.4 km/h across 114 checks, 14.2 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 114 checks</span>
+      <span class="evidence">Mean error +10.3 km/h across 115 checks, 14.2 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 115 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, icon_seamless slightly over-forecasts cloud cover here.</span>
-      <span class="evidence">Mean error -13.2 points across 75 checks, 4.5 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 75 checks</span>
+      <span class="evidence">Mean error -12.7 points across 76 checks, 4.4 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 76 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, ukmo_seamless systematically under-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error +1.7°C across 114 checks, 16.3 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 114 checks</span>
+      <span class="evidence">Mean error +1.7°C across 115 checks, 16.2 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 115 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, ukmo_seamless systematically under-forecasts peak wind here.</span>
-      <span class="evidence">Mean error +14.6 km/h across 114 checks, 21.6 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 114 checks</span>
+      <span class="evidence">Mean error +14.6 km/h across 115 checks, 21.8 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 115 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, ukmo_seamless systematically under-forecasts cloud cover here.</span>
-      <span class="evidence">Mean error +32.8 points across 75 checks, 9.2 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 75 checks</span>
+      <span class="evidence">Mean error +33.3 points across 76 checks, 9.4 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 76 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, kenya_met slightly under-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error +0.6°C across 48 checks, 3.4 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 48 checks</span>
+      <span class="evidence">Mean error +0.6°C across 49 checks, 3.5 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 49 checks</span>
     </li>
     <li>
       <span class="claim">At Day+3, olw_blend, olw_code_blend, ecmwf_ifs025, icon_seamless, best_match, gfs_seamless beat the best trivial baseline.</span>
-      <span class="evidence">persistence 64/114 (56%), the best of 2 trivial baseline(s); a model has to clear it by more than the 15-point noise floor to count. Clearing it: olw_blend 79%, olw_code_blend 78%, ecmwf_ifs025 78%, icon_seamless 77%, best_match 75%, gfs_seamless 74%.</span>
-      <span class="confidence confidence-established">established &middot; 80 checks</span>
+      <span class="evidence">persistence 65/115 (57%), the best of 2 trivial baseline(s); a model has to clear it by more than the 15-point noise floor to count. Clearing it: olw_blend 79%, olw_code_blend 78%, ecmwf_ifs025 78%, icon_seamless 77%, best_match 76%, gfs_seamless 73%.</span>
+      <span class="confidence confidence-established">established &middot; 81 checks</span>
     </li>
     <li>
       <span class="claim">At Day+7, olw_blend is the strongest rain caller here and gfs_seamless the weakest.</span>
-      <span class="evidence">olw_blend 59/73 (81%) vs gfs_seamless 72/110 (65%); a 15-point gap, above the 15-point noise floor.</span>
-      <span class="confidence confidence-established">established &middot; 73 checks</span>
+      <span class="evidence">olw_blend 60/74 (81%) vs gfs_seamless 72/111 (65%); a 16-point gap, above the 15-point noise floor.</span>
+      <span class="confidence confidence-established">established &middot; 74 checks</span>
     </li>
     <li>
       <span class="claim">At Day+7, gfs_seamless slightly under-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error +0.5°C across 110 checks, 5.0 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 110 checks</span>
+      <span class="evidence">Mean error +0.5°C across 111 checks, 4.9 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 111 checks</span>
     </li>
     <li>
       <span class="claim">At Day+7, gfs_seamless systematically under-forecasts peak wind here.</span>
-      <span class="evidence">Mean error +20.8 km/h across 110 checks, 26.1 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 110 checks</span>
+      <span class="evidence">Mean error +20.8 km/h across 111 checks, 26.3 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 111 checks</span>
     </li>
     <li>
       <span class="claim">At Day+7, gfs_seamless slightly over-forecasts cloud cover here.</span>
-      <span class="evidence">Mean error -7.6 points across 71 checks, 2.5 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 71 checks</span>
+      <span class="evidence">Mean error -7.6 points across 72 checks, 2.5 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 72 checks</span>
     </li>
     <li>
       <span class="claim">At Day+7, ecmwf_ifs025 systematically under-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error +2.0°C across 110 checks, 8.5 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 110 checks</span>
+      <span class="evidence">Mean error +2.0°C across 111 checks, 8.3 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 111 checks</span>
     </li>
     <li>
       <span class="claim">At Day+7, ecmwf_ifs025 slightly over-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error -0.3°C across 110 checks, 2.1 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 110 checks</span>
+      <span class="evidence">Mean error -0.3°C across 111 checks, 2.2 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 111 checks</span>
     </li>
     <li>
       <span class="claim">At Day+7, ecmwf_ifs025 slightly under-forecasts peak wind here.</span>
-      <span class="evidence">Mean error +7.9 km/h across 110 checks, 11.6 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 110 checks</span>
+      <span class="evidence">Mean error +7.9 km/h across 111 checks, 11.7 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 111 checks</span>
     </li>
     <li>
       <span class="claim">At Day+7, best_match systematically under-forecasts daytime highs here.</span>
-      <span class="evidence">Mean error +1.5°C across 110 checks, 7.4 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 110 checks</span>
+      <span class="evidence">Mean error +1.5°C across 111 checks, 7.3 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 111 checks</span>
     </li>
     <li>
       <span class="claim">At Day+7, best_match slightly over-forecasts overnight lows here.</span>
-      <span class="evidence">Mean error -0.4°C across 110 checks, 2.6 standard errors from zero.</span>
-      <span class="confidence confidence-established">established &middot; 110 checks</span>
+      <span class="evidence">Mean error -0.4°C across 111 checks, 2.6 standard errors from zero.</span>
+      <span class="confidence confidence-established">established &middot; 111 checks</span>
     </li>
     <li>
       <span class="claim">At Day+7, olw_blend, ecmwf_ifs025, olw_code_blend, best_match beat the best trivial baseline.</span>
-      <span class="evidence">persistence 57/110 (52%), the best of 2 trivial baseline(s); a model has to clear it by more than the 15-point noise floor to count. Clearing it: olw_blend 81%, ecmwf_ifs025 78%, olw_code_blend 75%, best_match 73%.</span>
-      <span class="confidence confidence-established">established &middot; 73 checks</span>
+      <span class="evidence">persistence 58/111 (52%), the best of 2 trivial baseline(s); a model has to clear it by more than the 15-point noise floor to count. Clearing it: olw_blend 81%, ecmwf_ifs025 78%, olw_code_blend 76%, best_match 73%.</span>
+      <span class="confidence confidence-established">established &middot; 74 checks</span>
     </li>
   </ul>
 
@@ -281,32 +276,32 @@
     <tbody>
       <tr>
         <td>gfs_seamless</td>
-        <td>82/116</td>
-        <td>71%</td>
+        <td>82/117</td>
+        <td>70%</td>
         <td>-0.6&deg;C</td>
         <td>+0.3&deg;C</td>
-        <td>+17.6 km/h</td>
+        <td>+17.7 km/h</td>
         <td>+0.2 hPa</td>
         <td>-1.9 h</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>ecmwf_ifs025</td>
-        <td>93/116</td>
+        <td>94/117</td>
         <td>80%</td>
         <td>+0.8&deg;C</td>
         <td>+0.1&deg;C</td>
         <td>+10.4 km/h</td>
         <td>+0.7 hPa</td>
-        <td>+0.3 h</td>
+        <td>+0.0 h</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>icon_seamless</td>
-        <td>89/116</td>
+        <td>90/117</td>
         <td>77%</td>
         <td>+0.8&deg;C</td>
-        <td>-2.1&deg;C</td>
+        <td>-2.2&deg;C</td>
         <td>+9.3 km/h</td>
         <td>+0.3 hPa</td>
         <td>+4.3 h</td>
@@ -314,18 +309,18 @@
       </tr>
       <tr>
         <td>ukmo_seamless</td>
-        <td>85/116</td>
-        <td>73%</td>
+        <td>86/117</td>
+        <td>74%</td>
         <td>+0.4&deg;C</td>
         <td>+1.4&deg;C</td>
-        <td>+13.0 km/h</td>
-        <td>-0.3 hPa</td>
+        <td>+13.1 km/h</td>
+        <td>-0.2 hPa</td>
         <td>-2.7 h</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>best_match</td>
-        <td>87/116</td>
+        <td>88/117</td>
         <td>75%</td>
         <td>+0.3&deg;C</td>
         <td>+0.1&deg;C</td>
@@ -336,51 +331,51 @@
       </tr>
       <tr>
         <td>olw_blend</td>
-        <td>74/91</td>
-        <td>81%</td>
+        <td>75/92</td>
+        <td>82%</td>
         <td>+0.3&deg;C</td>
         <td>+0.2&deg;C</td>
-        <td>-0.4 km/h</td>
+        <td>-0.3 km/h</td>
         <td>&mdash;</td>
-        <td>-1.4 h</td>
+        <td>-1.9 h</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>olw_code_blend</td>
-        <td>88/106</td>
+        <td>89/107</td>
         <td>83%</td>
         <td>+0.0&deg;C</td>
         <td>+0.0&deg;C</td>
         <td>+0.0 km/h</td>
         <td>&mdash;</td>
-        <td>-1.0 h</td>
+        <td>-1.2 h</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>persistence</td>
-        <td>78/116</td>
+        <td>78/117</td>
         <td>67%</td>
         <td>+0.0&deg;C</td>
         <td>+0.0&deg;C</td>
-        <td>-0.1 km/h</td>
+        <td>+0.0 km/h</td>
         <td>+0.0 hPa</td>
         <td>-1.1 h</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>climatology</td>
-        <td>34/116</td>
+        <td>34/117</td>
         <td>29%</td>
         <td>+0.2&deg;C</td>
         <td>+0.5&deg;C</td>
-        <td>-0.2 km/h</td>
+        <td>-0.1 km/h</td>
         <td>&mdash;</td>
         <td>&mdash;</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>kenya_met</td>
-        <td>62/82</td>
+        <td>63/83</td>
         <td>76%</td>
         <td>+0.5&deg;C</td>
         <td>-0.2&deg;C</td>
@@ -399,40 +394,40 @@
     <tbody>
       <tr>
         <td>gfs_seamless</td>
-        <td>84/114</td>
-        <td>74%</td>
+        <td>84/115</td>
+        <td>73%</td>
         <td>-0.9&deg;C</td>
-        <td>+0.3&deg;C</td>
-        <td>+16.2 km/h</td>
+        <td>+0.2&deg;C</td>
+        <td>+16.3 km/h</td>
         <td>+0.2 hPa</td>
         <td>&mdash;</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>ecmwf_ifs025</td>
-        <td>89/114</td>
+        <td>90/115</td>
         <td>78%</td>
         <td>+0.4&deg;C</td>
         <td>+0.0&deg;C</td>
-        <td>+7.6 km/h</td>
+        <td>+7.5 km/h</td>
         <td>+0.3 hPa</td>
         <td>&mdash;</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>icon_seamless</td>
-        <td>88/114</td>
+        <td>89/115</td>
         <td>77%</td>
         <td>+0.7&deg;C</td>
         <td>-2.5&deg;C</td>
-        <td>+10.4 km/h</td>
+        <td>+10.3 km/h</td>
         <td>+0.0 hPa</td>
         <td>&mdash;</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>ukmo_seamless</td>
-        <td>78/114</td>
+        <td>78/115</td>
         <td>68%</td>
         <td>+0.2&deg;C</td>
         <td>+1.7&deg;C</td>
@@ -443,18 +438,18 @@
       </tr>
       <tr>
         <td>best_match</td>
-        <td>86/114</td>
-        <td>75%</td>
+        <td>87/115</td>
+        <td>76%</td>
         <td>+0.1&deg;C</td>
         <td>-0.1&deg;C</td>
-        <td>-0.4 km/h</td>
+        <td>-0.5 km/h</td>
         <td>+0.3 hPa</td>
         <td>&mdash;</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>olw_blend</td>
-        <td>63/80</td>
+        <td>64/81</td>
         <td>79%</td>
         <td>&mdash;</td>
         <td>&mdash;</td>
@@ -465,7 +460,7 @@
       </tr>
       <tr>
         <td>olw_code_blend</td>
-        <td>79/101</td>
+        <td>80/102</td>
         <td>78%</td>
         <td>&mdash;</td>
         <td>&mdash;</td>
@@ -476,8 +471,8 @@
       </tr>
       <tr>
         <td>persistence</td>
-        <td>64/114</td>
-        <td>56%</td>
+        <td>65/115</td>
+        <td>57%</td>
         <td>-0.1&deg;C</td>
         <td>+0.0&deg;C</td>
         <td>+0.1 km/h</td>
@@ -487,19 +482,19 @@
       </tr>
       <tr>
         <td>climatology</td>
-        <td>27/114</td>
-        <td>24%</td>
+        <td>27/115</td>
+        <td>23%</td>
         <td>+0.2&deg;C</td>
         <td>+0.6&deg;C</td>
-        <td>-0.1 km/h</td>
+        <td>+0.0 km/h</td>
         <td>&mdash;</td>
         <td>&mdash;</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>kenya_met</td>
-        <td>28/48</td>
-        <td>58%</td>
+        <td>29/49</td>
+        <td>59%</td>
         <td>-0.5&deg;C</td>
         <td>+0.6&deg;C</td>
         <td>&mdash;</td>
@@ -517,23 +512,23 @@
     <tbody>
       <tr>
         <td>gfs_seamless</td>
-        <td>72/110</td>
+        <td>72/111</td>
         <td>65%</td>
         <td>-0.4&deg;C</td>
         <td>+0.5&deg;C</td>
         <td>+20.8 km/h</td>
-        <td>+0.2 hPa</td>
+        <td>+0.3 hPa</td>
         <td>&mdash;</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>ecmwf_ifs025</td>
-        <td>86/110</td>
+        <td>87/111</td>
         <td>78%</td>
         <td>+2.0&deg;C</td>
         <td>-0.3&deg;C</td>
         <td>+7.9 km/h</td>
-        <td>+0.1 hPa</td>
+        <td>+0.2 hPa</td>
         <td>&mdash;</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
@@ -561,18 +556,18 @@
       </tr>
       <tr>
         <td>best_match</td>
-        <td>80/110</td>
+        <td>81/111</td>
         <td>73%</td>
         <td>+1.5&deg;C</td>
         <td>-0.4&deg;C</td>
-        <td>-0.4 km/h</td>
+        <td>-0.3 km/h</td>
         <td>+0.1 hPa</td>
         <td>&mdash;</td>
         <td><span class="confidence confidence-established">established</span></td>
       </tr>
       <tr>
         <td>olw_blend</td>
-        <td>59/73</td>
+        <td>60/74</td>
         <td>81%</td>
         <td>&mdash;</td>
         <td>&mdash;</td>
@@ -583,8 +578,8 @@
       </tr>
       <tr>
         <td>olw_code_blend</td>
-        <td>70/93</td>
-        <td>75%</td>
+        <td>71/94</td>
+        <td>76%</td>
         <td>&mdash;</td>
         <td>&mdash;</td>
         <td>&mdash;</td>
@@ -594,7 +589,7 @@
       </tr>
       <tr>
         <td>persistence</td>
-        <td>57/110</td>
+        <td>58/111</td>
         <td>52%</td>
         <td>-0.1&deg;C</td>
         <td>+0.0&deg;C</td>
@@ -605,11 +600,11 @@
       </tr>
       <tr>
         <td>climatology</td>
-        <td>25/110</td>
+        <td>25/111</td>
         <td>23%</td>
         <td>+0.2&deg;C</td>
         <td>+0.6&deg;C</td>
-        <td>-0.4 km/h</td>
+        <td>-0.3 km/h</td>
         <td>&mdash;</td>
         <td>&mdash;</td>
         <td><span class="confidence confidence-established">established</span></td>
