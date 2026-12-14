@@ -2,31 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-06T03:02:12.819355+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 30.399,
-      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
-    },
-    {
-      "at": "2026-12-07T03:01:50.221580+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "forecast",
-      "outcome": "http_200",
-      "elapsed_s": 51.462
-    },
-    {
-      "at": "2026-12-07T03:02:43.850836+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "timeout",
-      "elapsed_s": 90.054
-    },
-    {
       "at": "2026-12-07T03:07:13.906314+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -247,6 +222,14 @@
       "outcome": "http_200",
       "elapsed_s": 32.959,
       "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-12-14T03:05:09.158827+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "forecast",
+      "outcome": "http_200",
+      "elapsed_s": 28.563
     }
   ]
 }
