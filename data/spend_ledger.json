@@ -2,14 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-07T03:07:13.906314+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "timeout",
-      "elapsed_s": 90.128
-    },
-    {
       "at": "2026-12-07T03:15:44.036010+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -230,6 +222,41 @@
       "purpose": "forecast",
       "outcome": "http_200",
       "elapsed_s": 28.563
+    },
+    {
+      "at": "2026-12-14T03:05:39.909235+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 27.328,
+      "audit": "refused: today (shape: ends on ','); unanswered: extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-12-14T03:06:07.242645+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "write-up",
+      "outcome": "timeout",
+      "elapsed_s": 90.085
+    },
+    {
+      "at": "2026-12-14T03:07:37.329708+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "openai/gpt-oss-120b",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 2.592,
+      "audit": "passed: today, severe, secondary; refused: extended (brief labels: NEXT THREE DAYS); synoptic (brief labels: CALL); confidence (brief labels: CALL, REVIEW, DATA SUFFICIENCY)"
+    },
+    {
+      "at": "2026-12-14T03:07:39.932317+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 126.595,
+      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
     }
   ]
 }
