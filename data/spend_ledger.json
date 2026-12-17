@@ -230,6 +230,30 @@
       "outcome": "http_200",
       "elapsed_s": 154.416,
       "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-12-17T03:05:18.632164+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "forecast",
+      "outcome": "timeout",
+      "elapsed_s": 90.14
+    },
+    {
+      "at": "2026-12-17T03:06:48.775484+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "forecast",
+      "outcome": "timeout",
+      "elapsed_s": 90.044
+    },
+    {
+      "at": "2026-12-17T03:08:18.822780+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "purpose": "forecast",
+      "outcome": "http_404",
+      "elapsed_s": 0.313
     }
   ]
 }
