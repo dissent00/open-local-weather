@@ -2,15 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-13T03:02:00.076426+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 32.959,
-      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
-    },
-    {
       "at": "2026-12-14T03:05:09.158827+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -370,6 +361,56 @@
       "purpose": "forecast",
       "outcome": "http_200",
       "elapsed_s": 78.455
+    },
+    {
+      "at": "2026-12-20T03:03:05.382325+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "timeout",
+      "elapsed_s": 90.071
+    },
+    {
+      "at": "2026-12-20T03:07:35.455789+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "timeout",
+      "elapsed_s": 90.113
+    },
+    {
+      "at": "2026-12-20T03:16:05.571179+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 3.676
+    },
+    {
+      "at": "2026-12-20T03:16:09.250003+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 1.768
+    },
+    {
+      "at": "2026-12-20T03:16:11.020176+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "openai/gpt-oss-120b",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 1.682,
+      "audit": "passed: today, secondary, synoptic; refused: extended (brief labels: CALL, SKY BY DAY, SKY, NEXT THREE DAYS); severe (brief labels: PEAK CAPE AHEAD); confidence (brief labels: CALL, REVIEW, DATA SUFFICIENCY)"
+    },
+    {
+      "at": "2026-12-20T03:16:12.716068+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 194.131,
+      "audit": "passed: today, extended, severe, secondary, confidence; refused: synoptic (figures not in the brief: 1.3hPa)"
     }
   ]
 }
