@@ -2,41 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-15T03:07:12.243195+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 44.19,
-      "audit": "refused: today (3063 words, cap 125); unanswered: extended, severe, secondary, synoptic, confidence"
-    },
-    {
-      "at": "2026-12-15T03:07:56.451148+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.8-flash",
-      "purpose": "write-up",
-      "outcome": "timeout",
-      "elapsed_s": 90.099
-    },
-    {
-      "at": "2026-12-15T03:09:26.552357+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "openai/gpt-oss-120b",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 3.259,
-      "audit": "passed: today, severe; refused: extended (192 words, cap 140); secondary (brief labels: WIND); synoptic (brief labels: CALL, BASIN PRESSURE); confidence (brief labels: CALL, RECORD, REVIEW, DATA SUFFICIENCY)"
-    },
-    {
-      "at": "2026-12-15T03:09:29.821469+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "nvidia/nemotron-3.5-super-vl:free",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 209.998,
-      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
-    },
-    {
       "at": "2026-12-16T03:01:49.334417+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -443,6 +408,56 @@
       "purpose": "forecast",
       "outcome": "http_404",
       "elapsed_s": 0.276
+    },
+    {
+      "at": "2026-12-22T03:04:47.651913+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 2.383
+    },
+    {
+      "at": "2026-12-22T03:07:50.037507+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 15.081
+    },
+    {
+      "at": "2026-12-22T03:15:05.121995+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "timeout",
+      "elapsed_s": 90.126
+    },
+    {
+      "at": "2026-12-22T03:16:35.251219+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 17.463
+    },
+    {
+      "at": "2026-12-22T03:16:52.716701+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "openai/gpt-oss-120b",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 2.603,
+      "audit": "passed: today, severe, secondary; refused: extended (brief labels: CALL, SKY BY DAY, SKY, NEXT THREE DAYS, RECORD); synoptic (brief labels: CALL, BASIN PRESSURE); confidence (brief labels: CALL, RECORD, REVIEW, DATA SUFFICIENCY)"
+    },
+    {
+      "at": "2026-12-22T03:16:55.336980+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 93.111,
+      "audit": "passed: today, severe, secondary, synoptic; refused: extended (brief labels: RECORD); confidence (brief labels: RECORD, REVIEW, DATA SUFFICIENCY)"
     }
   ]
 }
