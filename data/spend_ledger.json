@@ -2,22 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-15T03:02:27.512775+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "forecast",
-      "outcome": "http_200",
-      "elapsed_s": 12.481
-    },
-    {
-      "at": "2026-12-15T03:02:42.166752+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "timeout",
-      "elapsed_s": 90.075
-    },
-    {
       "at": "2026-12-15T03:07:12.243195+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -435,6 +419,30 @@
       "outcome": "http_200",
       "elapsed_s": 255.212,
       "audit": "passed: today, extended, severe, secondary, synoptic; refused: confidence (brief labels: RECORD)"
+    },
+    {
+      "at": "2026-12-22T03:01:51.781931+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "forecast",
+      "outcome": "http_503",
+      "elapsed_s": 82.75
+    },
+    {
+      "at": "2026-12-22T03:03:14.535248+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "forecast",
+      "outcome": "timeout",
+      "elapsed_s": 90.133
+    },
+    {
+      "at": "2026-12-22T03:04:44.672892+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "purpose": "forecast",
+      "outcome": "http_404",
+      "elapsed_s": 0.276
     }
   ]
 }
