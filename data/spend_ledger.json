@@ -456,6 +456,41 @@
       "purpose": "forecast",
       "outcome": "http_404",
       "elapsed_s": 0.244
+    },
+    {
+      "at": "2026-12-25T03:04:48.109111+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 53.81,
+      "audit": "refused: today (612 words, cap 125); unanswered: extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-12-25T03:05:41.932394+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 7.846
+    },
+    {
+      "at": "2026-12-25T03:05:49.781484+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "openai/gpt-oss-120b",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 1.872,
+      "audit": "passed: today, secondary; refused: extended (brief labels: SKY BY DAY, SKY, NEXT THREE DAYS, RECORD); severe (brief labels: PEAK CAPE AHEAD); synoptic (brief labels: BASIN PRESSURE); confidence (brief labels: REVIEW, DATA SUFFICIENCY)"
+    },
+    {
+      "at": "2026-12-25T03:05:51.667660+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 198.559,
+      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
     }
   ]
 }
