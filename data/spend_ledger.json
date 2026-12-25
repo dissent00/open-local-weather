@@ -2,38 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-18T03:01:57.172410+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "forecast",
-      "outcome": "timeout",
-      "elapsed_s": 90.104
-    },
-    {
-      "at": "2026-12-18T03:03:27.279347+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.8-flash",
-      "purpose": "forecast",
-      "outcome": "http_503",
-      "elapsed_s": 0.36
-    },
-    {
-      "at": "2026-12-18T03:03:27.643579+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "baidu/ernie-5.5-flash-preview:free",
-      "purpose": "forecast",
-      "outcome": "http_404",
-      "elapsed_s": 0.365
-    },
-    {
-      "at": "2026-12-18T03:03:30.402907+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "timeout",
-      "elapsed_s": 90.091
-    },
-    {
       "at": "2026-12-18T03:08:00.495919+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -464,6 +432,30 @@
       "outcome": "http_200",
       "elapsed_s": 244.38,
       "audit": "passed: today, extended, severe, secondary, synoptic; refused: confidence (brief labels: REVIEW, DATA SUFFICIENCY)"
+    },
+    {
+      "at": "2026-12-25T03:03:11.931372+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "forecast",
+      "outcome": "http_503",
+      "elapsed_s": 3.375
+    },
+    {
+      "at": "2026-12-25T03:03:15.313519+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "forecast",
+      "outcome": "timeout",
+      "elapsed_s": 90.121
+    },
+    {
+      "at": "2026-12-25T03:04:45.438484+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "purpose": "forecast",
+      "outcome": "http_404",
+      "elapsed_s": 0.244
     }
   ]
 }
