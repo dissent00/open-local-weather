@@ -2,14 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-20T03:03:05.382325+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "timeout",
-      "elapsed_s": 90.071
-    },
-    {
       "at": "2026-12-20T03:07:35.455789+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -433,6 +425,23 @@
       "purpose": "forecast",
       "outcome": "http_200",
       "elapsed_s": 23.908
+    },
+    {
+      "at": "2026-12-27T03:02:29.408457+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "timeout",
+      "elapsed_s": 90.137
+    },
+    {
+      "at": "2026-12-27T03:06:59.548032+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 32.789,
+      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
     }
   ]
 }
