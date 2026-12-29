@@ -2,38 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-22T03:01:51.781931+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "forecast",
-      "outcome": "http_503",
-      "elapsed_s": 82.75
-    },
-    {
-      "at": "2026-12-22T03:03:14.535248+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.8-flash",
-      "purpose": "forecast",
-      "outcome": "timeout",
-      "elapsed_s": 90.133
-    },
-    {
-      "at": "2026-12-22T03:04:44.672892+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "baidu/ernie-5.5-flash-preview:free",
-      "purpose": "forecast",
-      "outcome": "http_404",
-      "elapsed_s": 0.276
-    },
-    {
-      "at": "2026-12-22T03:04:47.651913+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "http_503",
-      "elapsed_s": 2.383
-    },
-    {
       "at": "2026-12-22T03:07:50.037507+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -400,6 +368,49 @@
       "purpose": "forecast",
       "outcome": "http_200",
       "elapsed_s": 27.739
+    },
+    {
+      "at": "2026-12-29T03:02:12.865524+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 2.146
+    },
+    {
+      "at": "2026-12-29T03:05:15.012968+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 71.301,
+      "audit": "refused: today (8506 words, cap 125); unanswered: extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2026-12-29T03:06:26.350411+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 2.404
+    },
+    {
+      "at": "2026-12-29T03:06:28.756412+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "openai/gpt-oss-120b",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 1.491,
+      "audit": "passed: today, secondary, synoptic; refused: extended (brief labels: SKY BY DAY, SKY, NEXT THREE DAYS, RECORD); severe (brief labels: PEAK CAPE AHEAD); confidence (brief labels: REVIEW, DATA SUFFICIENCY)"
+    },
+    {
+      "at": "2026-12-29T03:06:30.257844+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 194.466,
+      "audit": "passed: today, extended, severe, secondary, confidence; refused: synoptic (figures not in the brief: 0.7hPa)"
     }
   ]
 }
