@@ -2,40 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-23T03:15:27.037120+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "http_503",
-      "elapsed_s": 0.27
-    },
-    {
-      "at": "2026-12-23T03:15:27.310781+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.8-flash",
-      "purpose": "write-up",
-      "outcome": "http_503",
-      "elapsed_s": 1.711
-    },
-    {
-      "at": "2026-12-23T03:15:29.025095+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "openai/gpt-oss-120b",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 1.787,
-      "audit": "passed: today, severe, secondary, synoptic; refused: extended (brief labels: NEXT THREE DAYS); confidence (brief labels: REVIEW, DATA SUFFICIENCY)"
-    },
-    {
-      "at": "2026-12-23T03:15:30.828978+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "nvidia/nemotron-3.5-super-vl:free",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 172.51,
-      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
-    },
-    {
       "at": "2026-12-24T03:02:54.840447+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -412,6 +378,14 @@
       "outcome": "http_200",
       "elapsed_s": 111.126,
       "audit": "passed: today, severe, secondary, synoptic, confidence; refused: extended (145 words, cap 140)"
+    },
+    {
+      "at": "2026-12-31T03:02:25.560447+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "forecast",
+      "outcome": "http_200",
+      "elapsed_s": 27.253
     }
   ]
 }
