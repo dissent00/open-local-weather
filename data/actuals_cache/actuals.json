@@ -6048,6 +6048,48 @@
         "station_peak_wind_kmh": "metar_station",
         "station_wind_direction_deg": "metar_station"
       }
+    },
+    "2026-12-31": {
+      "rain": false,
+      "high_c": 30.3,
+      "low_c": 20.1,
+      "peak_wind_kmh": 52.6,
+      "sustained_wind_kmh": 26.0,
+      "mslp_trend": 0.10000000000002274,
+      "onset_hour": null,
+      "precip_mm": 0.1,
+      "thunder": false,
+      "precipitation": false,
+      "precipitation_onset": null,
+      "station_high_c": 31.0,
+      "station_low_c": 19.0,
+      "station_peak_wind_kmh": 29.63,
+      "station_peak_gust_kmh": null,
+      "station_wind_direction_deg": {
+        "3": 60.0,
+        "12": 170.0,
+        "18": 230.0
+      },
+      "cloud_cover_pct": 71.0,
+      "station_cloud_oktas": 1.6,
+      "lightning": null,
+      "provenance": {
+        "rain": "era5_archive",
+        "high_c": "era5_archive",
+        "low_c": "era5_archive",
+        "peak_wind_kmh": "era5_archive",
+        "sustained_wind_kmh": "era5_archive",
+        "mslp_trend": "era5_archive",
+        "precip_mm": "era5_archive",
+        "cloud_cover_pct": "era5_archive",
+        "thunder": "metar_station",
+        "precipitation": "metar_station",
+        "station_cloud_oktas": "metar_station",
+        "station_high_c": "metar_station",
+        "station_low_c": "metar_station",
+        "station_peak_wind_kmh": "metar_station",
+        "station_wind_direction_deg": "metar_station"
+      }
     }
   },
   "secondary": {
@@ -10496,6 +10538,37 @@
       "station_peak_gust_kmh": null,
       "station_wind_direction_deg": null,
       "cloud_cover_pct": 34.4,
+      "station_cloud_oktas": null,
+      "lightning": null,
+      "provenance": {
+        "rain": "era5_archive",
+        "high_c": "era5_archive",
+        "low_c": "era5_archive",
+        "peak_wind_kmh": "era5_archive",
+        "sustained_wind_kmh": "era5_archive",
+        "mslp_trend": "era5_archive",
+        "precip_mm": "era5_archive",
+        "cloud_cover_pct": "era5_archive"
+      }
+    },
+    "2026-12-31": {
+      "rain": false,
+      "high_c": 28.6,
+      "low_c": 20.9,
+      "peak_wind_kmh": 49.7,
+      "sustained_wind_kmh": 27.5,
+      "mslp_trend": -0.10000000000002274,
+      "onset_hour": null,
+      "precip_mm": 0.2,
+      "thunder": null,
+      "precipitation": null,
+      "precipitation_onset": null,
+      "station_high_c": null,
+      "station_low_c": null,
+      "station_peak_wind_kmh": null,
+      "station_peak_gust_kmh": null,
+      "station_wind_direction_deg": null,
+      "cloud_cover_pct": 73.2,
       "station_cloud_oktas": null,
       "lightning": null,
       "provenance": {
