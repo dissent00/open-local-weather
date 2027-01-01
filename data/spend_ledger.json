@@ -2,23 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-25T03:04:45.438484+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "baidu/ernie-5.5-flash-preview:free",
-      "purpose": "forecast",
-      "outcome": "http_404",
-      "elapsed_s": 0.244
-    },
-    {
-      "at": "2026-12-25T03:04:48.109111+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 53.81,
-      "audit": "refused: today (612 words, cap 125); unanswered: extended, severe, secondary, synoptic, confidence"
-    },
-    {
       "at": "2026-12-25T03:05:41.932394+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.8-flash",
@@ -355,6 +338,41 @@
       "purpose": "forecast",
       "outcome": "http_404",
       "elapsed_s": 0.123
+    },
+    {
+      "at": "2027-01-01T03:04:10.699215+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 60.296,
+      "audit": "refused: today (424 words, cap 125); unanswered: extended, severe, secondary, synoptic, confidence"
+    },
+    {
+      "at": "2027-01-01T03:05:11.003347+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "write-up",
+      "outcome": "http_503",
+      "elapsed_s": 3.551
+    },
+    {
+      "at": "2027-01-01T03:05:14.556215+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "openai/gpt-oss-120b",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 1.983,
+      "audit": "passed: today, severe, secondary, synoptic; refused: extended (brief labels: CALL, NEXT THREE DAYS, RECORD); confidence (brief labels: CALL, RECORD)"
+    },
+    {
+      "at": "2027-01-01T03:05:16.550432+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "purpose": "write-up",
+      "outcome": "http_200",
+      "elapsed_s": 103.137,
+      "audit": "passed: today, extended, severe, secondary, confidence; refused: synoptic (figures not in the brief: 0.1hPa)"
     }
   ]
 }
