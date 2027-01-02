@@ -2,40 +2,6 @@
   "note": "Append-only record of LLM call attempts. Written BEFORE each call so a crash cannot lose the count. The 24-hour total is recomputed from these entries, never stored. outcome/elapsed_s are filled in when the call returns; a row without them is one that never came back.",
   "calls": [
     {
-      "at": "2026-12-25T03:05:41.932394+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.8-flash",
-      "purpose": "write-up",
-      "outcome": "http_503",
-      "elapsed_s": 7.846
-    },
-    {
-      "at": "2026-12-25T03:05:49.781484+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "openai/gpt-oss-120b",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 1.872,
-      "audit": "passed: today, secondary; refused: extended (brief labels: SKY BY DAY, SKY, NEXT THREE DAYS, RECORD); severe (brief labels: PEAK CAPE AHEAD); synoptic (brief labels: BASIN PRESSURE); confidence (brief labels: REVIEW, DATA SUFFICIENCY)"
-    },
-    {
-      "at": "2026-12-25T03:05:51.667660+00:00",
-      "provider": "OpenAICompatProvider",
-      "model": "nvidia/nemotron-3.5-super-vl:free",
-      "purpose": "write-up",
-      "outcome": "http_200",
-      "elapsed_s": 198.559,
-      "audit": "passed: today, extended, severe, secondary, synoptic, confidence"
-    },
-    {
-      "at": "2026-12-26T03:02:07.787783+00:00",
-      "provider": "GeminiProvider",
-      "model": "gemini-3.6-flash",
-      "purpose": "forecast",
-      "outcome": "http_200",
-      "elapsed_s": 27.392
-    },
-    {
       "at": "2026-12-26T03:02:37.895954+00:00",
       "provider": "GeminiProvider",
       "model": "gemini-3.6-flash",
@@ -373,6 +339,30 @@
       "outcome": "http_200",
       "elapsed_s": 103.137,
       "audit": "passed: today, extended, severe, secondary, confidence; refused: synoptic (figures not in the brief: 0.1hPa)"
+    },
+    {
+      "at": "2027-01-02T03:02:16.005977+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.6-flash",
+      "purpose": "forecast",
+      "outcome": "http_503",
+      "elapsed_s": 0.626
+    },
+    {
+      "at": "2027-01-02T03:02:16.635724+00:00",
+      "provider": "GeminiProvider",
+      "model": "gemini-3.8-flash",
+      "purpose": "forecast",
+      "outcome": "http_503",
+      "elapsed_s": 1.14
+    },
+    {
+      "at": "2027-01-02T03:02:17.780703+00:00",
+      "provider": "OpenAICompatProvider",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "purpose": "forecast",
+      "outcome": "http_404",
+      "elapsed_s": 0.25
     }
   ]
 }
